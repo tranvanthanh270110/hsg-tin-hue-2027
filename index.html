@@ -441,7 +441,15 @@ const trainingData = (() => {
   const states = {forgotten:'Quên sạch',learning:'Đang ôn',mastered:'Đã nắm',review:'Cần ôn lại'};
   const verdicts = {todo:'Chưa làm',AC:'AC · Đúng',WA:'WA · Sai kết quả',TLE:'TLE · Quá thời gian',RTE:'RTE · Lỗi khi chạy'};
   const tiers = {array:1,sort:1,prefix:1,binary:1,window:1,math:1,greedy:1,backup:1,dp:2,graph:2,'advanced-dp':2,weighted:2,range:2};
-  const refs = {array:'vi/algo/basic/computational-complexity',prefix:'algo/data-structures/prefix-sum-and-difference-array',binary:'algo/basic/binary-search',backup:'algo/basic/backtracking.md',graph:'vi/algo/graph-theory/breadth-first-search',dp:'vi/algo/dp',dsu:'algo/graph-theory/minimum-spanning-tree',lca:'algo/data-structures/lca-binlift.md'};
+  const refs = {
+    array:'algo/basic/computational-complexity',sort:'algo/basic/sorting',prefix:'algo/data-structures/prefix-sum-and-difference-array',
+    binary:'algo/basic/Binary-Search',window:'algo/basic/two-pointers',math:'algo/algebra/prime_sieve.md',greedy:'algo/greedy-new',
+    backup:'algo/basic/backtracking.md',dp:'algo/dp/basic-dynamic-programming-1.md',graph:'algo/graph-theory/breadth-first-search.md',
+    'advanced-dp':'algo/dp/basic-dynamic-programming-2.md',weighted:'algo/graph-theory/shortest-path',range:'algo/data-structures/fenwick',
+    monotonic:'algo/data-structures/deque-min-max',dsu:'algo/data-structures/disjoint-set-union',strings:'algo/string/kmp',
+    'advanced-dp-3':'algo/dp/dp-bitmask','advanced-graph':'algo/graph-theory/Depth-First-Search-Tree.md',lca:'algo/data-structures/lca-binlift.md',
+    sweep:'algo/geometry/Sweep-Line.md','math-3':'algo/math/modular-inverse',stress:'algo/skill/sinh-test-new',
+  };
   const extra = [
     ['cpp',1,'C++17/20, STL & nhập xuất tệp','Ôn vector, pair, map, set, priority_queue, sort và long long. Dùng freopen đúng tên đề, kể cả phần mở rộng và chữ hoa/thường.','Biên dịch C++17 và chạy thử một chương trình có .INP/.OUT độc lập.','https://cpp-ref.vnoi.info/'],
     ['monotonic',2,'Stack & deque đơn điệu','Dùng stack tìm phần tử gần nhất, dùng deque lấy min/max trên cửa sổ. Mỗi chỉ số được thêm và bỏ tối đa một lần.','Tự viết hai biến thể xử lý các giá trị bằng nhau.',`${cp}data_structures/stack_queue_modification.html`],
@@ -452,7 +460,7 @@ const trainingData = (() => {
     ['lca',3,'LCA & binary lifting','Tiền xử lý tổ tiên 2^k và độ sâu. Cân bằng độ sâu trước khi nhảy để tìm tổ tiên chung.','Tính khoảng cách hai đỉnh từ LCA, thử khi một đỉnh là tổ tiên của đỉnh kia.',`${cp}graph/lca_binary_lifting.html`],
     ['sweep',3,'Quét đường thẳng','Đưa đoạn về các sự kiện, chọn thứ tự cho các sự kiện trùng tọa độ và duy trì tập hoạt động.','Tự giải thích quy ước đoạn đóng/mở qua test trùng đầu mút.',`${cp}geometry/length-of-segments-union.html`],
     ['math-3',3,'Toán trung cấp','Ôn lũy thừa nhanh, tổ hợp, nghịch đảo modulo khi đủ điều kiện và phân tích thừa số nhiều truy vấn.','Tự kiểm tra điều kiện lấy nghịch đảo và xử lý trường hợp chia hết.',`${cp}algebra/binary-exp.html`],
-    ['stress',3,'Sinh test & chiến thuật nhóm điểm','Viết lời giải vét cạn từ ràng buộc nhỏ, sinh test có seed và so kết quả với lời giải tối ưu.','Lưu test phản ví dụ nhỏ nhất và giải thích một nhóm test còn bỏ.',index],
+    ['stress',3,'Sinh test & chiến thuật nhóm điểm','Viết lời giải vét cạn từ ràng buộc nhỏ, sinh test có seed và so kết quả với lời giải tối ưu.','Lưu test phản ví dụ nhỏ nhất và giải thích một nhóm test còn bỏ.',`${wiki}algo/skill/sinh-test-new`],
   ].map(([id,tier,title,learn,check,url]) => ({id,tier,title,summary:check,learn,check,url,source:url === index ? 'VNOI Wiki' : url.includes('cpp-ref') ? 'VNOI C++' : 'CP-Algorithms',icon:'target',vnoi:reference()}));
   const topics = [...study.curriculum.map(topic => ({...topic,tier:tiers[topic.id]})),...extra].map(topic => ({...topic,vnoi:reference(refs[topic.id])})).sort((a,b) => a.tier - b.tier);
   const roadmapNames = ['Khái niệm cơ bản','Thuật toán cơ bản 1','Số học cơ bản','Phân tích độ phức tạp','Thuật toán sắp xếp','Thuật toán cơ bản 2','Cấu trúc dữ liệu cơ bản 1','Cấu trúc dữ liệu cơ bản 2','Đồ thị cơ bản','Đường đi ngắn nhất','Đồ thị trung cấp','Cây trung cấp','Xử lý xâu cơ bản','Hình học tính toán','Quy hoạch động trung cấp','Chia căn','Toán trung cấp','Kỹ năng thi đấu','Lý thuyết trò chơi','Đồ thị nâng cao','Cây nâng cao 1','Chuyên đề bổ sung','Luồng trên mạng','Toán nâng cao','Xâu nâng cao','Cây nâng cao 2','Quy hoạch động nâng cao'];
@@ -528,7 +536,7 @@ const trainingData = (() => {
 })();
 
 const cppTemplates = [
-  {id:'file-io',title:'Fast I/O & freopen',hint:'Chạy thông thường bằng stdin/stdout. Bật USE_FILES và sửa tên tệp theo đề khi luyện chế độ tệp.',code:`#include <cstdio>
+  {id:'file-io',title:'Fast I/O & freopen',hint:'Mặc định dùng stdin/stdout. Để dùng tệp, sửa TENBAI theo đề rồi khai báo #define USE_FILES ở đầu tệp hoặc biên dịch với -DUSE_FILES.',code:`#include <cstdio>
 #include <iostream>
 
 int main() {
