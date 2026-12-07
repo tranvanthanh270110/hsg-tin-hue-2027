@@ -1,0 +1,1260 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f5f1">
+  <meta name="description" content="Lộ trình 44 tuần ôn HSG Tin học Huế 2027, sổ tay bài tập, lịch ôn lại và phòng thi ảo 150 phút.">
+  <title>Đường đua Tin học · Huế 2027</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;650;700;800&display=swap');
+
+:root{color-scheme:light;--paper:#f3f5f1;--white:#fff;--ink:#172820;--muted:#56665e;--line:#dce5dc;--forest:#153a2a;--moss:#dcead9;--soft:#edf4eb;--accent:#c6ec9a;--radius:18px;--rail:228px;font-family:"Be Vietnam Pro","Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);font-synthesis:none}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-size:1rem;line-height:1.6}
+body,button,input,select,textarea{font-family:"Be Vietnam Pro","Segoe UI",Arial,sans-serif}
+button,input,select,textarea{font-size:inherit}
+button,a,input,select,textarea,summary{-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+button{cursor:pointer}
+button:disabled{cursor:default;opacity:.6}
+:focus-visible{outline:3px solid #3c8b5e;outline-offset:3px}
+[hidden]{display:none!important}
+main:focus{outline:none}
+p,h1,h2,h3{margin:0}
+h1,h2,h3,strong{line-height:1.26}
+svg{display:block;width:1.25rem;height:1.25rem;flex:none}
+.icon{display:inline-grid;place-items:center;flex:none}
+.skip{position:fixed;left:1rem;top:1rem;transform:translateY(-160%);z-index:9;padding:.65rem 1rem;background:var(--white);border-radius:8px}
+.skip:focus{transform:none}
+.rail{z-index:4;position:fixed;left:0;top:0;bottom:0;width:var(--rail);background:#fbfcfa;border-right:1px solid var(--line);padding:28px 16px 19px;display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;gap:11px;margin:2px 3px 38px}
+.brand-mark{width:38px;height:38px;display:grid;place-items:center;flex:none;background:var(--forest);color:var(--accent);border-radius:11px;font:700 1.02rem Consolas,monospace}
+.brand strong,.brand small{display:block;white-space:nowrap}
+.brand strong{font-size:.90rem;font-weight:800;letter-spacing:-.045em}
+.brand small{font-size:.75rem;color:var(--muted);margin-top:4px}
+.nav{display:grid;gap:5px}
+.nav a,.rail-settings{min-height:44px;width:100%;display:flex;align-items:center;gap:11px;padding:0 12px;border-radius:9px;font-size:.88rem;font-weight:600;color:#465a50;white-space:nowrap}
+.nav a:hover,.rail-settings:hover{background:#eef3ed}
+.nav a[aria-current]{background:#e4efe0;color:#1c4c35;font-weight:800}
+.rail-bottom{margin-top:auto}
+.rail-milestone{padding:15px 10px 15px;display:flex;gap:9px;align-items:flex-start;border-top:1px solid var(--line);margin-bottom:3px}
+.rail-milestone strong,.rail-milestone small{display:block;font-size:.8rem}
+.rail-milestone small{color:var(--muted);margin-top:4px}
+.rail-dot{width:7px;height:7px;display:block;border-radius:50%;background:#4b8b5b;margin-top:5px;flex:none}
+.rail-settings{background:none;border:0;text-align:left}
+.layout{margin-left:var(--rail);min-height:100svh;display:flex;flex-direction:column}
+.topbar{height:70px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,3.3vw,50px);background:#f8faf7;border-bottom:1px solid var(--line);gap:12px}
+.topbar>div{display:flex;align-items:center;gap:10px}
+#breadcrumb{font-size:.86rem;color:#475c50;font-weight:650}
+#breadcrumb::first-letter{text-transform:uppercase}
+.top-settings{display:flex;align-items:center;gap:8px;background:var(--white);border:1px solid var(--line);border-radius:9px;padding:8px 12px;color:var(--forest);font-size:.85rem;font-weight:700;white-space:nowrap}
+.top-settings:hover{background:var(--soft)}
+.top-settings svg{width:17px;height:17px}
+.menu-button{display:none}
+main,.footer{width:min(100%,1400px);margin:0 auto;padding-left:clamp(20px,3.3vw,50px);padding-right:clamp(20px,3.3vw,50px)}
+main{padding-top:28px;padding-bottom:38px;flex:1}
+.footer{display:flex;justify-content:space-between;gap:12px;padding-top:15px;padding-bottom:18px;border-top:1px solid var(--line);font-size:.80rem;color:var(--muted)}
+.hero{isolation:isolate;position:relative;min-height:351px;overflow:hidden;background:#101f18;border-radius:22px;color:#f5f8ee;display:flex;align-items:center}
+.hero-media,.hero-grid{pointer-events:none;position:absolute;inset:0;z-index:-1}
+.hero-media{background-color:#1c3927;background-image:linear-gradient(90deg,#10251bd9 0%,#11271ce6 23%,#10251b88 47%,#0c1c1377 100%),linear-gradient(0deg,#10231caa 3%,transparent 45%),url('https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Meridian_Gate_of_the_Imperial_City_of_Hu%E1%BA%BF_at_night%2C_seen_from_the_inside.jpg/1280px-Meridian_Gate_of_the_Imperial_City_of_Hu%E1%BA%BF_at_night%2C_seen_from_the_inside.jpg');background-position:center,center,center 48%;background-size:cover;background-repeat:no-repeat}
+.hero-grid{opacity:.42;background:repeating-linear-gradient(90deg,transparent 0 63px,#c6ec9a2a 64px,transparent 65px),repeating-linear-gradient(0deg,transparent 0 55px,#c6ec9a22 56px,transparent 57px);mask-image:linear-gradient(90deg,transparent 30%,#000 100%)}
+.hero-inner{padding:39px clamp(23px,4.2vw,57px);width:100%}
+.hero-kicker{display:inline-flex;align-items:center;gap:8px;background:#a6d59d20;border:1px solid #b5e29a55;border-radius:999px;color:#e3f8d1;padding:3px 11px;font-size:.83rem;font-weight:600;margin-bottom:14px}
+.hero-kicker span{width:6px;height:6px;background:#c9f29d;border-radius:50%}
+.hero h1{font-size:clamp(2.4rem,5.1vw,5rem);font-weight:800;line-height:1.04;letter-spacing:-.075em;max-width:760px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#dfebde;margin:17px 0 23px;font-size:clamp(.95rem,1.55vw,1.06rem);max-width:470px}
+.hero-caption{position:absolute;right:18px;bottom:13px;color:#e1efdd;font-size:.75rem;background:#10251b9f;padding:2px 8px;border-radius:4px}
+.button-row{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+.button{--button-bg:var(--white);--button-color:var(--forest);--button-border:var(--line);display:inline-flex;align-items:center;justify-content:center;gap:8px;width:max-content;max-width:100%;background:var(--button-bg);color:var(--button-color);border:1px solid var(--button-border);border-radius:9px;min-height:42px;padding:8px 14px;font-size:.87rem;font-weight:750;line-height:1.25;text-align:center}
+.button:not(:disabled):hover{filter:brightness(.94)}
+.button svg{width:17px;height:17px}
+.button.light{--button-bg:#d4f1b5;--button-color:#193325;--button-border:#d4f1b5}
+.button.ghost{--button-bg:#183226c4;--button-color:#f4ffe9;--button-border:#92a995}
+.button.primary{--button-bg:var(--forest);--button-color:#fff;--button-border:var(--forest)}
+.button.subtle{--button-bg:#f5f8f3;--button-border:#d3e1d4}
+.button.small{min-height:37px;padding:6px 12px}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:15px 0 20px}
+.metric{display:flex;align-items:flex-start;gap:11px;padding:15px 12px;background:var(--white);border:1px solid var(--line);border-radius:13px;min-width:0}
+.metric-icon{background:#eaf2e7;color:#2e6248;border-radius:9px;display:grid;place-items:center;width:36px;height:36px;flex:none}
+.metric-name,.metric strong,.metric small{display:block}
+.metric-name{font-size:.80rem;color:#516159;font-weight:600;line-height:1.35}
+.metric strong{font-size:clamp(1.05rem,1.75vw,1.5rem);margin:3px 0 2px;letter-spacing:-.045em;overflow-wrap:anywhere}
+.metric small{color:var(--muted);font-size:.73rem;line-height:1.35}
+.dash-grid{display:grid;grid-template-columns:minmax(0,1.52fr) minmax(0,1fr);gap:16px}
+.panel{border:1px solid var(--line);border-radius:var(--radius);background:var(--white);padding:20px 22px;min-width:0}
+.panel-header{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.panel h2,.diagnostic h2{font-weight:800;font-size:1.23rem;letter-spacing:-.045em}
+.panel p,.diagnostic p{font-size:.92rem;color:var(--muted);margin:8px 0 13px}
+.eyebrow{display:block;color:#447255;font-size:.78rem;font-weight:800;margin:0 0 4px}
+.badge,.tag{display:inline-flex;padding:3px 8px;border-radius:6px;background:#eef3ed;color:#435d4d;line-height:1.3;font-size:.75rem;font-weight:700;min-height:22px;align-items:center}
+.badge{white-space:nowrap}
+.progress-caption{display:flex;justify-content:space-between;gap:8px;font-size:.81rem;color:var(--muted);margin-top:13px}
+.progress-caption strong{color:#305b42}
+progress{width:100%;height:8px;display:block;appearance:none;border:0;border-radius:8px;overflow:hidden;background:#e8efe6;margin:7px 0 10px;accent-color:#46875a}
+progress::-webkit-progress-bar{background:#e8efe6}
+progress::-webkit-progress-value{background:#46875a;border-radius:8px}
+progress::-moz-progress-bar{background:#46875a;border-radius:8px}
+.checklist{display:grid;gap:2px}
+.task{display:inline-flex;align-items:flex-start;gap:9px;min-height:37px;padding:7px 0;cursor:pointer;font-size:.88rem;line-height:1.45}
+.task input{width:18px;height:18px;min-width:18px;margin:0;accent-color:#346848;cursor:pointer}
+.task input:checked+span{color:#436f53}
+.text-link{color:#266344;font-size:.86rem;font-weight:800;text-decoration:underline;text-decoration-color:#8eb29b;text-underline-offset:.25em;text-decoration-thickness:1px}
+.text-link:hover{color:#113b27;text-decoration-color:currentColor}
+.weekly .text-link{display:inline-block;margin-top:8px}
+.timeline ol{padding:0;list-style:none;margin:15px 0 0 6px}
+.timeline li{position:relative;padding:0 0 13px 19px;border-left:1px solid #d9e5d8;line-height:1.3}
+.timeline li:last-child{border-color:transparent;padding-bottom:1px}
+.timeline li::before{content:"";position:absolute;left:-5px;top:4px;width:9px;height:9px;border-radius:50%;background:#71967d;box-shadow:0 0 0 3px #fff}
+.timeline li.highlight::before{background:#327a49;box-shadow:0 0 0 3px #dceadd}
+.timeline li span,.timeline li strong{display:block}
+.timeline li span{color:#557164;font-size:.76rem;margin-bottom:3px}
+.timeline li strong{font-size:.88rem}
+.page-heading{margin:4px 0 23px}
+.page-heading h1{font-size:clamp(2rem,4vw,3.25rem);font-weight:800;letter-spacing:-.065em}
+.page-heading p{color:var(--muted);max-width:650px;margin-top:7px}
+.summary-bar{display:flex;flex-wrap:wrap;gap:10px 25px;background:#e7f0e5;border:1px solid #d8e6d6;padding:11px 14px;border-radius:11px;margin-bottom:22px;font-size:.87rem;color:#385544;font-weight:650}
+.summary-bar span{display:flex;align-items:center;gap:9px}
+.summary-bar svg{width:17px;height:17px}
+.plan-group,.source-section{margin:0 0 25px}
+.plan-group h2,.source-section h2{font-size:1.2rem;letter-spacing:-.035em;margin:0 0 11px}
+.accordion{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--white)}
+.lesson{scroll-margin-top:16px}
+.lesson+.lesson{border-top:1px solid var(--line)}
+.lesson summary{list-style:none;display:grid;grid-template-columns:minmax(120px,195px) minmax(0,1fr) auto 20px;gap:12px;align-items:center;cursor:pointer;padding:14px 17px;min-height:57px}
+summary::-webkit-details-marker{display:none}
+.lesson summary:hover,.lesson[open]>summary{background:#f3f7f1}
+.lesson-date{font-size:.84rem;color:#436554}
+.lesson summary strong{font-size:.95rem}
+.lesson-count{font-size:.80rem;color:#375c46;font-weight:750}
+.down{color:#486955}
+.lesson[open] .down{transform:rotate(180deg)}
+.lesson-body{padding:14px 22px 18px;border-top:1px solid var(--line)}
+.lesson-body p{color:var(--muted);margin-bottom:7px}
+.lesson-body .button-row{margin-top:10px}
+.guide p:last-child,.resource p:last-child{margin-bottom:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 17px}
+.chip{border:1px solid #d5e1d5;border-radius:999px;background:#fcfdfb;color:#365447;min-height:39px;padding:5px 12px;font-size:.86rem;font-weight:700}
+.chip[aria-pressed="true"]{background:var(--forest);border-color:var(--forest);color:var(--white)}
+.knowledge-grid,.source-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.knowledge{display:flex;flex-direction:column;align-items:flex-start;scroll-margin-top:16px}
+.knowledge-top{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;margin-bottom:10px}
+.knowledge h2{font-size:1.13rem}
+.knowledge details{font-size:.87rem;margin:0 0 7px;width:100%}
+.knowledge details summary{font-weight:700;color:#365e47;cursor:pointer;padding:6px 0;list-style-position:inside}
+.knowledge details summary::marker{color:#568269}
+.knowledge details p{font-size:.88rem}
+.knowledge .tip{background:#eef4eb;border-left:3px solid #65977a;border-radius:6px;padding:8px 10px;margin:7px 0 10px}
+.knowledge .tip p{margin:3px 0 0}
+.knowledge-actions{margin-top:auto;display:flex;gap:14px;flex-wrap:wrap}
+.mastered{border-top:1px solid var(--line);padding-top:10px;margin-top:10px;width:100%}
+.diagnostic{display:flex;justify-content:space-between;align-items:center;gap:16px;border-radius:14px;background:#e6f0e2;border:1px solid #d3e4d0;padding:16px 19px;margin-bottom:15px}
+.diagnostic p{margin-bottom:0}
+.exercise-controls{display:grid;grid-template-columns:minmax(150px,1.4fr) repeat(4,minmax(110px,1fr));gap:8px}
+input:not([type="checkbox"]),select,textarea{color:var(--ink);border:1px solid #cbdacc;border-radius:8px;background:#fff;padding:8px 10px;min-width:0;min-height:41px;width:100%;font-size:.88rem}
+textarea{resize:vertical}
+select{appearance:none;padding-right:25px;background-image:linear-gradient(45deg,transparent 50%,#537461 50%),linear-gradient(135deg,#537461 50%,transparent 50%);background-size:5px 5px;background-position:calc(100% - 13px) 52%,calc(100% - 8px) 52%;background-repeat:no-repeat}
+.search{position:relative;display:flex;align-items:center}
+.search .icon{position:absolute;left:9px;color:#49705a}
+.search svg{width:16px;height:16px}
+.search input{padding-left:32px}
+.list-count{margin:12px 0 6px;color:var(--muted);font-size:.85rem}
+.exercise-list{border:1px solid var(--line);background:var(--white);border-radius:14px;overflow:hidden}
+.exercise{display:grid;grid-template-columns:minmax(155px,1fr) 104px 76px 77px minmax(67px,max-content);gap:10px;align-items:center;min-height:65px;padding:9px 15px}
+.exercise+.exercise{border-top:1px solid var(--line)}
+.exercise-name strong,.exercise-name small{display:block;overflow-wrap:anywhere}
+.exercise-name small,.exercise-source{color:var(--muted);font-size:.81rem}
+.exercise-name small{margin-top:3px}
+.difficulty{width:max-content}
+.task.solve{min-height:0;white-space:nowrap}
+.empty{padding:19px;color:var(--muted)}
+.empty .button{margin-top:8px}
+.journal-grid{margin-bottom:17px;align-items:start}
+.form-stack{display:grid;gap:12px;margin-top:13px}
+.form-stack label,.settings-fields label,.duration{display:grid;gap:4px;font-size:.84rem;font-weight:700;color:#375445}
+.settings-fields{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.timer-panel .duration{max-width:170px}
+.timer-display{font-family:Consolas,"Courier New",monospace;font-size:clamp(2.5rem,5vw,4.2rem);line-height:1.3;color:var(--forest);letter-spacing:-.08em;font-weight:700;margin:8px 0 14px}
+.score-pill{display:inline-grid;place-items:center;padding:6px 8px;background:var(--soft);color:#28563c;border-radius:7px;font-size:.82rem;white-space:nowrap}
+.records .muted{margin-bottom:0}
+.record-list{margin-top:13px}
+.record-list article{display:grid;align-items:start;grid-template-columns:minmax(0,1fr) auto 32px;gap:13px;border-top:1px solid var(--line);padding:12px 0 4px}
+.record-list small{display:block;font-size:.80rem;color:var(--muted);margin-top:3px}
+.record-list p{overflow-wrap:anywhere;white-space:pre-wrap;margin:5px 0}
+.record-score{font-size:1.32rem;color:#265d40}
+.record-score small{display:inline}
+.resource{display:flex;align-items:flex-start;flex-direction:column}
+.resource h3{margin:10px 0 0;font-size:1.09rem;letter-spacing:-.035em}
+.resource p{margin:7px 0 13px}
+.resource .button{margin-top:auto}
+.credit{font-size:.78rem!important}
+.credit a{font-size:inherit}
+dialog{border:1px solid var(--line);border-radius:17px;width:min(530px,calc(100vw - 30px));max-height:calc(100vh - 30px);padding:20px 23px 23px;color:var(--ink);box-shadow:0 18px 90px #10281943}
+dialog::backdrop{background:#14221ba6}
+.dialog-top{display:flex;justify-content:space-between;gap:6px;margin-bottom:14px}
+.dialog-top h2{font-size:1.25rem}
+.dialog-top p,.backup p,.form-note{font-size:.88rem;color:var(--muted);margin-top:5px}
+.icon-button{display:grid;place-items:center;background:#f2f6f1;border:1px solid var(--line);color:#335c44;border-radius:8px;width:33px;height:33px;flex:none}
+.icon-button:hover{background:#e4efe1}
+.dialog-actions{display:flex;justify-content:flex-end;margin:13px 0}
+.backup{border-top:1px solid var(--line);padding-top:13px}
+.backup h3{font-size:1rem}
+.backup .button-row{margin-top:9px}
+.toast{position:fixed;z-index:8;bottom:16px;right:16px;max-width:calc(100vw - 32px);background:#173c2a;color:#fff;padding:11px 15px;border-radius:9px;font-size:.9rem;box-shadow:0 6px 24px #10281943}
+
+@media(max-width:1180px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.knowledge-grid,.source-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.exercise-controls{grid-template-columns:repeat(4,minmax(0,1fr))}.search{grid-column:1/-1}}
+@media(max-width:900px){:root{--rail:190px}.rail{padding-left:10px;padding-right:10px}.brand{gap:7px}.brand-mark{width:32px;height:32px}.brand strong{font-size:.79rem}.dash-grid{grid-template-columns:1fr}.exercise{grid-template-columns:minmax(135px,1fr) 74px 72px minmax(66px,max-content)}.exercise .difficulty{display:none}}
+@media(max-width:690px){.rail{position:static;width:100%;padding:12px 16px;border:0;border-bottom:1px solid var(--line);display:block}.brand{margin:0;width:max-content}.brand strong{font-size:.90rem}.brand small{font-size:.75rem;margin-top:2px}.rail-bottom{display:none}.nav{display:none;grid-template-columns:1fr 1fr;margin:12px 0 0}.menu-open .nav{display:grid}.layout{margin-left:0;min-height:calc(100svh - 59px)}.topbar{height:50px;padding:0 15px}.topbar #breadcrumb{font-size:.77rem}.menu-button{display:grid;place-items:center;border:0;background:transparent;color:var(--forest);padding:6px;border-radius:6px}.top-settings{padding:5px 8px;font-size:.77rem}.top-settings svg{width:15px;height:15px}main,.footer{padding-left:14px;padding-right:14px}main{padding-top:15px}.hero{min-height:327px;border-radius:16px}.hero-inner{padding:26px 19px 39px}.hero h1{font-size:clamp(2.2rem,9.5vw,3.8rem)}.hero p{margin:15px 0 18px}.hero-caption{bottom:7px;right:8px}.hero-kicker{font-size:.75rem}.hero-media{background-image:linear-gradient(90deg,#10251be8,#10251b9d 65%,#0c1c1370),linear-gradient(0deg,#10231caa,transparent 45%),url('https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Meridian_Gate_of_the_Imperial_City_of_Hu%E1%BA%BF_at_night%2C_seen_from_the_inside.jpg/1280px-Meridian_Gate_of_the_Imperial_City_of_Hu%E1%BA%BF_at_night%2C_seen_from_the_inside.jpg');background-position:center,center,61% center}.metric{gap:7px;padding:11px 8px}.metric-icon{width:30px;height:30px}.metric-icon svg{width:17px;height:17px}.metric-name{font-size:.75rem}.metric strong{font-size:1.09rem}.metric small{font-size:.70rem}.metrics{gap:7px;margin:10px 0 13px}.panel{padding:15px}.dash-grid{gap:12px}.page-heading{margin-bottom:17px}.lesson summary{grid-template-columns:1fr auto 18px;gap:4px 8px;padding:10px 12px}.lesson-date{grid-column:1/-1;font-size:.76rem}.lesson-body{padding:12px 14px}.exercise-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.diagnostic{display:grid;gap:10px;padding:13px}.exercise{gap:7px;padding:8px;grid-template-columns:minmax(0,1fr) 66px 68px}.exercise .exercise-source{display:none}.exercise .button{padding:5px 7px}.exercise-name strong{font-size:.87rem}.exercise-name small{font-size:.75rem}.solve{font-size:.76rem;gap:4px}.solve input{width:15px;height:15px;min-width:15px}.knowledge-grid,.source-grid{gap:8px}.knowledge,.resource{padding:12px}.knowledge-actions{gap:7px}.footer{font-size:.72rem}}
+@media(max-width:370px){.knowledge-grid,.source-grid{grid-template-columns:1fr}.badge{white-space:normal}.task{font-size:.82rem}.hero h1{font-size:2.15rem}.hero .button{padding:7px 8px;font-size:.8rem}.footer{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+.rail{overflow-y:auto}.rail-bottom{padding-top:18px}.phase-hero{min-height:315px}.phase-hero .hero-inner{padding-top:33px;padding-bottom:33px}
+.metrics.milestones{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:8px}.study-metrics{margin-top:8px}.muted{color:var(--muted)}
+.due-list{list-style:none;margin:8px 0 14px;padding:0}.due-list li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:.88rem}.due-list span{color:var(--muted);white-space:nowrap}.due-list a{font-weight:750;color:#245d3c}
+.phase{padding:0}.phase>summary,.template>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer}.phase>summary{padding:16px 20px}.phase>summary h2,.phase>summary p{margin:2px 0}.phase>p{margin:0 20px 12px}.phase>.accordion{margin:0 16px 16px}.phase[open]>summary .down,.template[open]>summary .down{transform:rotate(180deg)}
+.tier-overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:18px}.tier-card h2{font-size:1.05rem}.tier-card p{margin:6px 0 10px}.tier-bar{display:flex;gap:2px;height:12px;border-radius:99px;overflow:hidden;background:#e4e7e3}.tier-bar span[style="flex:0"]{display:none}.state-0{background:#ccd6cf}.state-1{background:#e7b66d}.state-2{background:#42865d}.state-3{background:#8da1cd}.tier-breakdown{display:grid;grid-template-columns:1fr 1fr;gap:3px 9px;margin-top:9px;font-size:.73rem;color:var(--muted)}.tier-breakdown span{display:flex;align-items:center;gap:5px}.tier-breakdown i{display:inline-block;width:7px;height:7px;border-radius:50%;flex:none}
+.topic-progress{display:grid;width:100%;gap:5px;margin:13px 0 3px;font-size:.83rem;font-weight:700;color:#375445}.knowledge>small{font-size:.75rem}.roadmap{margin-top:16px}.roadmap>summary,.guide>summary{font-weight:750;cursor:pointer}.roadmap ol{columns:3;gap:26px;margin:4px 0 0;padding-left:24px;font-size:.88rem}.roadmap li{padding:3px;break-inside:avoid}
+.workbook-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:11px}.workbook-top .chips{margin:0}.chips a{display:inline-flex;align-items:center}.chip[aria-current="page"]{background:var(--forest);color:#fff;border-color:var(--forest)}.workbook-row{grid-template-columns:minmax(140px,1.5fr) minmax(125px,.7fr) minmax(205px,max-content)}.workbook-row .button-row{justify-content:flex-end}.review-date{display:block;font-size:.78rem;color:#286a45;margin-top:3px}.result-tag{width:max-content}.result-AC{background:#def1df;color:#285e3d}.result-WA,.result-RTE{background:#fce9e4;color:#8d3926}.result-TLE{background:#fbefd4;color:#714d14}.workbook-row{scroll-margin-top:12px}
+.sound-toggle{margin-top:7px}.timer-markers{list-style:none;margin:9px 0 4px;padding:0;display:grid;gap:6px}.timer-markers li{display:grid;grid-template-columns:88px 1fr;gap:8px;font-size:.88rem;color:var(--muted)}.timer-markers strong{color:#385f48}.exam-set{padding-left:22px;margin:9px 0 15px}.exam-set li{margin:4px 0}.exam-set code{display:block;font-size:.75rem;overflow-wrap:anywhere;color:#496254}.exam-scores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0;padding:10px;border:1px solid var(--line);border-radius:10px}.exam-scores legend{font-size:.84rem;font-weight:750;padding:0 4px}.exam-scores>div{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:7px;background:#f3f7f1;border-radius:8px}.exam-scores strong{grid-column:1/-1;font-size:.86rem}.exam-scores input{min-height:36px;padding:5px 7px}.form-stack output{font-size:.93rem;font-weight:750;color:var(--forest)}.form-note:empty{display:none}.score-chart ol{list-style:none;padding:0;margin:12px 0 0}.score-chart li{padding:7px 0;font-size:.84rem}.score-chart li>div{display:flex;justify-content:space-between;gap:8px}.score-chart li span{white-space:nowrap}.score-chart li strong{overflow-wrap:anywhere}.score-chart small{color:var(--muted)}.score-chart progress{margin:5px 0 0}
+.submit-check{margin-bottom:16px}.submit-check .button{margin-top:5px}.templates{display:grid;gap:10px}.template pre{background:#182c22;color:#eaf8ee;border-radius:9px;padding:14px;line-height:1.55;overflow:auto;font-size:.85rem;max-width:100%;margin:12px 0 0;white-space:pre}.copy-area{position:fixed;left:-9999px;top:0}.archive{margin-bottom:22px}.archive-list{list-style:none;padding:0;margin:0}.archive-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding:8px 0}.archive-list strong,.archive-list small{display:block}.archive-list strong{font-size:.9rem}.archive-list small{font-size:.78rem;color:var(--muted);margin-top:2px}.archive-list .button{flex:none}
+@media(max-width:1080px){.tier-overview{grid-template-columns:1fr 1fr}.tier-overview .tier-card:last-child{grid-column:1/-1}.workbook-row{grid-template-columns:minmax(130px,1fr) minmax(95px,max-content) minmax(175px,max-content)}}
+@media(max-width:690px){.phase-hero{min-height:290px}.phase-hero .hero-inner{padding-top:25px;padding-bottom:25px}.metrics.milestones{grid-template-columns:1fr}.metrics.milestones .metric{padding:10px 11px}.tier-overview{grid-template-columns:1fr}.tier-overview .tier-card:last-child{grid-column:auto}.workbook-top{flex-wrap:wrap}.workbook-row{grid-template-columns:minmax(0,1fr) auto;gap:7px;padding:9px 10px}.workbook-row .button-row{grid-column:1/-1;justify-content:flex-start}.workbook-row .result-tag{justify-self:end}.roadmap ol{columns:2}.phase>summary{padding:12px}.phase>p{margin:0 12px 9px}.phase>.accordion{margin:0 8px 8px}.timer-markers{font-size:.8rem}.score-chart .panel-header{flex-wrap:wrap}}
+
+</style>
+</head>
+<body>
+  <a class="skip" href="#main">Đến nội dung chính</a>
+  <aside class="rail" id="rail">
+    <a class="brand" href="#tong-quan"><span class="brand-mark" aria-hidden="true">&gt;_</span><span><strong>Đường đua Tin học</strong><small>Huế · Mùa thi 2027</small></span></a>
+    <nav class="nav" aria-label="Menu chính" id="nav"></nav>
+    <div class="rail-bottom">
+      <div class="rail-milestone"><span class="rail-dot"></span><div><strong>Vòng chọn cấp trường</strong><small id="rail-date">Tháng 2/2027</small></div></div>
+      <button class="rail-settings" data-action="settings"><span class="icon" data-icon="settings"></span> Cài đặt & sao lưu</button>
+    </div>
+  </aside>
+  <div class="layout">
+    <header class="topbar"><div><button class="menu-button" data-action="menu" aria-label="Mở menu" aria-controls="nav" aria-expanded="false"><span class="icon" data-icon="menu"></span></button><span id="breadcrumb">Tổng quan</span></div><button class="top-settings" data-action="settings"><span class="icon" data-icon="calendar"></span><span id="top-date">Đặt ngày thi</span></button></header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="footer"><span>Đường đua Tin học · Huế 2027</span><span id="storage-state">Tiến độ lưu trên trình duyệt này</span></footer>
+  </div>
+  <dialog id="settings" aria-labelledby="settings-title"><form id="settings-form">
+    <div class="dialog-top"><div><h2 id="settings-title">Cài đặt & sao lưu</h2><p>Điền ngày thi khi trường có thông báo. Trang dùng mốc dự kiến khi để trống.</p></div><button class="icon-button" type="button" data-action="close-settings" aria-label="Đóng"><span class="icon" data-icon="close"></span></button></div>
+    <div class="settings-fields"><label>Ngày thi cấp trường<input type="date" name="schoolDate" min="2026-12-07" max="2028-12-31"></label><label>Ngày thi cấp thành phố<input type="date" name="cityDate" min="2026-12-07" max="2028-12-31"></label></div>
+    <div class="dialog-actions"><button class="button primary" type="submit">Lưu ngày thi</button></div>
+    <div class="backup"><h3>Sao lưu tiến độ</h3><p>Dùng tệp JSON để giữ bản sao hoặc chuyển tiến độ sang thiết bị khác. Nhập tệp sẽ thay thế tiến độ hiện có sau khi bạn xác nhận.</p><div class="button-row"><button class="button subtle" type="button" data-action="export">Xuất bản sao</button><button class="button subtle" type="button" data-action="import">Nhập bản sao</button><input type="file" id="import-file" accept=".json,application/json" hidden></div><p class="form-note" id="settings-status" role="status"></p></div>
+  </form></dialog>
+  <dialog id="problem-dialog" aria-labelledby="problem-heading"><form id="problem-form">
+    <div class="dialog-top"><div><h2 id="problem-heading">Ghi kết quả bài tập</h2><p id="problem-description"></p></div><button class="icon-button" type="button" data-action="close-problem" aria-label="Đóng"><span class="icon" data-icon="close"></span></button></div>
+    <div class="form-stack" id="problem-fields"></div><p class="form-note" id="problem-message" role="status"></p>
+    <div class="dialog-actions"><button class="button primary" type="submit">Lưu bài tập</button></div>
+  </form></dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <noscript>Hãy bật JavaScript để dùng lộ trình và lưu tiến độ.</noscript>
+<script>
+const study = (() => {
+  const c = (id, title, topic, level, diagnostic = false) => ({id:`cses-${id}`, title, topic, level, diagnostic, source:'CSES', url:`https://cses.fi/problemset/task/${id}/`});
+  const a = (id, title, topic, level) => ({id:`dp-${id}`, title, topic, level, source:'AtCoder', url:`https://atcoder.jp/contests/dp/tasks/dp_${id}`});
+  const cp = 'https://cp-algorithms.com/';
+  const wiki = 'https://wiki.vnoi.info/';
+  const curriculum = [
+    ['array','Mảng, xâu & độ phức tạp','Nền tảng','victory','Biết đọc ràng buộc, chọn kiểu số và viết vòng lặp đúng biên.','So sánh O(n), O(n log n), O(n²) theo n và giới hạn chạy. Ôn vector, string, chỉ số 0/1, kiểu số 64 bit.','Tự nêu được độ phức tạp và test n = 1, toàn phần tử giống nhau, tổng lớn.','VNOI Wiki',wiki],
+    ['sort','Sắp xếp & đếm tần suất','Nền tảng','sort','Nhóm phần tử, giữ chỉ số gốc và chọn cấu trúc lưu tần suất.','Ôn sort với cặp giá trị–chỉ số, set/map và mảng đếm khi miền giá trị nhỏ.','Giải được bài tìm hai phần tử và phân biệt hai chỉ số khi giá trị trùng.','VNOI Wiki',wiki],
+    ['prefix','Tổng tiền tố & mảng hiệu','Nền tảng','layers','Đổi nhiều truy vấn tổng đoạn thành phép trừ hai mốc.','Dùng P[0] = 0, P[i] = P[i−1] + a[i] và tổng [l,r] = P[r] − P[l−1]. Với mảng hiệu, cập nhật hai mốc rồi lấy tổng dồn.','Tự tính tổng đoạn 1D và 2D, xử lý l = 1 và r = n.','VNOI Wiki',`${wiki}algo/data-structures/prefix-sum-and-difference-array`],
+    ['binary','Tìm kiếm nhị phân','Vòng trường','target','Tìm vị trí hoặc đáp án nhỏ nhất thỏa một điều kiện đơn điệu.','Ôn lower_bound, upper_bound. Với nhị phân đáp án, viết và chứng minh hàm kiểm tra đúng trước khi chọn hai biên.','Xử lý được nghiệm ở biên và trường hợp miền tìm kiếm chỉ có một giá trị.','VNOI Wiki',`${wiki}algo/basic/binary-search`],
+    ['window','Hai con trỏ & cửa sổ trượt','Vòng trường','layers','Dịch hai biên để duy trì một điều kiện trên đoạn.','Dùng hai đầu sau khi sort, hoặc cửa sổ có bộ đếm. Kiểm tra điều kiện dịch biên trước khi áp dụng cho mảng có số âm.','Giải thích được vì sao mỗi con trỏ chỉ tiến O(n) bước.','VNOI Wiki',wiki],
+    ['math','Số học cho lập trình','Vòng trường','victory','Tính nhanh GCD, nguyên tố, ước số và phép toán modulo.','Ôn Euclid, duyệt đến √n, sàng Eratosthenes, phân tích thừa số và công thức số ước. Cẩn thận phép nhân tràn trước khi lấy modulo.','Chọn được giữa một lần kiểm tra và tiền xử lý cho nhiều truy vấn.','CP-Algorithms',`${cp}algebra/euclid-algorithm.html`],
+    ['greedy','Tham lam & bài toán đoạn','Vòng trường','target','Chọn theo một tiêu chí có thể chứng minh.','Tập đổi chỗ để chứng minh. Với bài chọn tối đa số đoạn không giao nhau, thử ưu tiên đoạn kết thúc sớm và kiểm tra quy ước hai đầu mút.','Tìm phản ví dụ cho ít nhất một tiêu chí chọn sai.','VNOI Wiki',wiki],
+    ['dp','Quy hoạch động cơ bản','Vòng trường','layers','Diễn đạt bài toán qua các trạng thái và lời giải con.','Viết ý nghĩa dp, khởi tạo, công thức chuyển và thứ tự duyệt. Ôn bài dãy 1D, đếm cách trên lưới và phép lấy modulo.','Tự viết lại công thức và xử lý trạng thái không đến được.','AtCoder', 'https://atcoder.jp/contests/dp/tasks'],
+    ['graph','BFS, DFS & đồ thị lưới','Vòng trường','route','Duyệt các đỉnh tới được và tìm đường ngắn nhất theo số cạnh.','Ôn danh sách kề, visited, BFS theo lớp, DFS đếm thành phần và mảng cha để dựng lại đường đi.','Làm được bài đếm vùng trên lưới và dựng một đường đi BFS.','CP-Algorithms',`${cp}graph/breadth-first-search.html`],
+    ['backup','Vét cạn, quay lui & điểm nhóm test','Vòng trường','code','Tìm lời giải đúng cho dữ liệu nhỏ và dùng nó để đối chiếu lời giải tối ưu.','Đọc các nhóm ràng buộc, tính độ phức tạp cho từng nhóm. Với bài liệt kê, dùng quay lui có điểm dừng rõ ràng.','Viết được lời giải cho n nhỏ và sinh test nhỏ để dò sai khác.','VNOI Wiki',wiki],
+    ['advanced-dp','Túi đồ, dãy con & DP theo đoạn','Cấp thành phố','layers','Kết hợp nhiều trạng thái, lưu vết và giảm bộ nhớ khi phù hợp.','Ôn túi đồ 0/1, LIS và chuyển trạng thái trên đoạn. Với túi đồ nén mảng, duyệt sức chứa giảm dần để mỗi vật chỉ lấy một lần.','Chọn được O(n²) hoặc O(n log n) cho LIS theo ràng buộc.','CP-Algorithms',`${cp}dynamic_programming/longest_increasing_subsequence.html`],
+    ['weighted','Dijkstra & hợp nhất tập (DSU)','Cấp thành phố','route','Xử lý đường đi với trọng số không âm và kết nối động.','Dijkstra dùng hàng đợi ưu tiên và kiểm tra trạng thái cũ. DSU dùng nén đường đi và gộp theo kích thước.','Phân biệt lúc dùng BFS, Dijkstra hoặc DSU.','CP-Algorithms',`${cp}graph/dijkstra.html`],
+    ['range','Nén tọa độ, Fenwick & segment tree','Cấp thành phố','sort','Xử lý cập nhật và truy vấn khi đề thực sự cần.','Ánh xạ giá trị theo thứ hạng, luyện tổng đoạn có cập nhật điểm, rồi mở rộng sang min/max bằng segment tree nếu gặp trong đề.','So sánh được tổng tiền tố tĩnh với hai cấu trúc có cập nhật.','CP-Algorithms',`${cp}data_structures/fenwick.html`],
+  ].map(([id,title,group,icon,summary,learn,check,source,url]) => ({id,title,group,icon,summary,learn,check,source,url}));
+  const exercises = [
+    c(1094,'Increasing Array','array','Cơ bản',true), c(1069,'Repetitions','array','Cơ bản'), c(1083,'Missing Number','array','Cơ bản'), c(1070,'Permutations','array','Cơ bản'),
+    c(1621,'Distinct Numbers','sort','Cơ bản',true), c(1640,'Sum of Two Values','sort','Cơ bản',true), c(1090,'Ferris Wheel','window','Vận dụng'), c(1084,'Apartments','window','Vận dụng'),
+    c(1646,'Static Range Sum Queries','prefix','Cơ bản',true), c(1661,'Subarray Sums II','prefix','Vận dụng'), c(1662,'Subarray Divisibility','prefix','Vận dụng'), c(1652,'Forest Queries','prefix','Vận dụng'),
+    c(1620,'Factory Machines','binary','Vận dụng'), c(1085,'Array Division','binary','Vận dụng'), c(1619,'Restaurant Customers','sort','Vận dụng'), c(1645,'Nearest Smaller Values','sort','Vận dụng'),
+    c(1618,'Trailing Zeros','math','Cơ bản'), c(1713,'Counting Divisors','math','Vận dụng'), c(1081,'Common Divisors','math','Vận dụng'), c(2182,'Divisor Analysis','math','Nâng cao'),
+    c(1629,'Movie Festival','greedy','Vận dụng'), c(1630,'Tasks and Deadlines','greedy','Vận dụng'), c(1074,'Stick Lengths','greedy','Vận dụng'),
+    c(1633,'Dice Combinations','dp','Cơ bản',true), c(1634,'Minimizing Coins','dp','Cơ bản'), c(1638,'Grid Paths I','dp','Vận dụng'), a('a','Frog 1','dp','Cơ bản'), a('b','Frog 2','dp','Vận dụng'), a('c','Vacation','dp','Vận dụng'),
+    c(1192,'Counting Rooms','graph','Cơ bản'), c(1667,'Message Route','graph','Vận dụng'), c(1666,'Building Roads','graph','Vận dụng'), c(1193,'Labyrinth','graph','Vận dụng'),
+    c(1623,'Apple Division','backup','Vận dụng'), c(1622,'Creating Strings','backup','Vận dụng'), c(1624,'Chessboard and Queens','backup','Vận dụng'),
+    c(1158,'Book Shop','advanced-dp','Vận dụng'), c(1145,'Increasing Subsequence','advanced-dp','Vận dụng'), c(1140,'Projects','advanced-dp','Nâng cao'), a('d','Knapsack 1','advanced-dp','Vận dụng'), a('e','Knapsack 2','advanced-dp','Nâng cao'), a('f','LCS','advanced-dp','Vận dụng'), a('l','Deque','advanced-dp','Nâng cao'),
+    c(1671,'Shortest Routes I','weighted','Vận dụng'), c(1675,'Road Reparation','weighted','Vận dụng'), c(1676,'Road Construction','weighted','Vận dụng'),
+    c(1648,'Dynamic Range Sum Queries','range','Vận dụng'), c(1649,'Dynamic Range Minimum Queries','range','Vận dụng'), c(1144,'Salary Queries','range','Nâng cao'),
+  ];
+  const plan = [
+    ['w1','7–13/12/2026','Khảo sát & lấy lại nhịp','Mảng, xâu, độ phức tạp và các dạng còn nhớ.', ['Làm bộ 5 bài khảo sát trong 120 phút','Ghi hai phần yếu nhất','Làm lại hai bài bị kẹt'], ['array','sort']],
+    ['w2','14–20/12/2026','Sắp xếp & tổng tiền tố','Dùng sort, đếm tần suất và trả lời truy vấn đoạn.', ['Làm 2 bài sắp xếp hoặc đếm','Làm 2 bài tổng tiền tố','Làm 3 bài trộn khi đã ẩn tên chuyên đề'], ['sort','prefix']],
+    ['w3','21–27/12/2026','Nhị phân & hai con trỏ','Tìm biên, tìm đáp án đơn điệu và duy trì cửa sổ.', ['Làm 2 bài nhị phân','Làm 2 bài hai con trỏ','Tự giải thích điều kiện đơn điệu trong một bài'], ['binary','window']],
+    ['w4','28/12–3/1/2027','Số học & tham lam','GCD, số nguyên tố, ước số và chọn các đoạn.', ['Làm 3 bài số học','Làm 2 bài tham lam','Viết lý do đúng hoặc phản ví dụ cho cách chọn sai'], ['math','greedy']],
+    ['w5','4–10/1/2027','Quy hoạch động','Tập viết trạng thái, thứ tự duyệt và công thức chuyển.', ['Giải hai bài quy hoạch động 1D','Giải Grid Paths I','Viết lại công thức của một bài sau 2 ngày'], ['dp']],
+    ['w6','11–17/1/2027','Đồ thị cơ bản & điểm từng phần','Duyệt lưới, đường đi BFS và chiến thuật cho dữ liệu nhỏ.', ['Giải Counting Rooms và Message Route','Giải một bài vét cạn cho ràng buộc nhỏ','Ôn lỗi sai hay gặp trên máy thi'], ['graph','backup']],
+    ['w7','18–24/1/2027','Thi thử cấp trường số 1','Làm đề mới đúng thời lượng trường thông báo.', ['Xin giáo viên bồi dưỡng đề và hướng dẫn chấm','Bấm giờ, lưu bài khi hết giờ','Ghi điểm và lỗi vào Nhật ký thi'], []],
+    ['w8','25–31/1/2027','Thi thử số 2 và số 3','Dùng hai đề mới, cách nhau ít nhất hai ngày.', ['Làm đề thử số 2','Chữa hai lỗi mất nhiều điểm nhất','Làm đề thử số 3'], []],
+    ['final','7 ngày trước vòng trường','Ôn nước rút','Chốt bài chắc điểm, cách nộp và định dạng vào/ra.', ['Làm lại 3 bài từng sai','Kiểm tra môi trường thi và định dạng tệp','Đặt ngày thi chính thức trong cài đặt'], []],
+    ['m1','Hai tuần sau vòng trường','Chữa lại đề đã thi','Phân biệt lỗi ý tưởng, cài đặt và chia giờ.', ['Tự viết lại bài bỏ dở','Chọn hai phần yếu để ôn tiếp'], []],
+    ['m2','Tháng 3–4/2027','Nâng bài đoạn & quy hoạch động','Tổng tiền tố 2D, mảng hiệu, túi đồ và dãy con.', ['Làm hai đề sát trình độ trong một tháng','Chữa một bài dãy con và một bài túi đồ'], ['prefix','advanced-dp']],
+    ['m3','Tháng 5–6/2027','Đồ thị có trọng số & nén tọa độ','Dijkstra, DSU, nén giá trị và cập nhật truy vấn.', ['Làm một đề mỗi hai tuần','Viết lại Dijkstra và DSU từ đầu'], ['weighted','range']],
+    ['m4','Tháng 7–8/2027','Luyện đề phối hợp','Tăng tốc cài đặt và luyện bài dùng nhiều kỹ thuật.', ['Làm một đề trọn giờ mỗi tuần','Làm lại một bài khó mỗi tuần'], ['advanced-dp','weighted','range']],
+    ['m5','6 tuần trước kỳ thi thành phố','Thi thử theo chuẩn đề thật','Bám thời lượng, môi trường và cách chấm hiện hành.', ['Giữ ba đề chưa xem để đo sức','Ghi ba kết quả gần nhất cùng thang điểm','Ưu tiên điểm dễ mất và các nhóm test còn bỏ trống'], []],
+  ].map(([id,date,title,description,tasks,topics]) => ({id,date,title,description,tasks,topics}));
+  const sources = [
+    ['VNOJ','Bài tập & chấm','Nền tảng của cộng đồng VNOI. Tìm bài tiếng Việt và đề luyện HSG theo tên hoặc nhóm thuật toán.','https://oj.vnoi.info/','Mở VNOJ'],
+    ['CSES Problem Set','Bài tập & chấm','Bài chuẩn theo chủ đề, từ mảng và sắp xếp đến quy hoạch động, đồ thị và truy vấn.','https://cses.fi/problemset/','Mở CSES'],
+    ['AtCoder Educational DP','Bài tập & chấm','Dãy bài quy hoạch động từ Frog 1 và Frog 2 đến túi đồ, LCS và trò chơi trên dãy.','https://atcoder.jp/contests/dp/tasks','Mở bộ bài DP'],
+    ['VNOI Wiki','Lý thuyết','Bài viết tiếng Việt về thuật toán, có mục lục để đọc theo từng chuyên đề.','https://wiki.vnoi.info/','Mở VNOI Wiki'],
+    ['CP-Algorithms','Lý thuyết','Tra giải thích, độ phức tạp và cách cài đặt thuật toán bằng tiếng Anh.','https://cp-algorithms.com/','Mở CP-Algorithms'],
+    ['Tin học phổ thông Huế 2025–2026','Đề Huế','Bản xem trước đề cấp thành phố có 4 bài và thời lượng 150 phút. Xin giáo viên bồi dưỡng bộ đề đầy đủ, dữ liệu chấm hoặc thang điểm để thi thử.','https://www.studocu.vn/vn/document/truong-trung-hoc-co-so/tin-hoc/de-thi-chon-hoc-sinh-gioi-tp-hue-2025-2026-mon-tin-hoc/149079474','Xem bản đề'],
+    ['Quyết định kết quả Huế 2025–2026','Đề Huế','Tham chiếu điểm các giải của năm cũ. Kết quả năm 2027 phụ thuộc vào đề và cách xếp giải của kỳ thi đó.','https://www.scribd.com/document/938470014/00-04-H57-4506-QD-SGDDT-2025-PL1-signed','Xem kết quả năm cũ'],
+    ['Huế Ngày Nay','Đề Huế','Tin về kỳ thi HSG THPT cấp thành phố Huế năm học 2026–2027, có bảng chuyên và không chuyên.','https://huengaynay.vn/giao-duc/tin-tuc-giao-duc/hon-3000-hoc-sinh-tham-gia-ky-thi-hoc-sinh-gioi-thpt-cap-thanh-pho-170624.html','Xem tin kỳ thi'],
+  ];
+  return {curriculum, exercises, plan, sources};
+})();
+
+const hueArchive = [
+  {
+    "group": "Tuyển sinh 10",
+    "year": "2026–2027",
+    "title": "Chuyên ĐH Khoa học Huế",
+    "url": "https://www.vietnamson.com/de-thi-tuyen-sinh-lop-10-chuyen-tin-thpt-chuyen-dh-khoa-hoc-hue-nam-hoc-2026-2027"
+  },
+  {
+    "group": "Tuyển sinh 10",
+    "year": "2025–2026",
+    "title": "Chuyên Tin (Scratch)",
+    "url": "https://www.vietnamson.com/de-thi-tuyen-sinh-lop-10-chuyen-tin-scratch-thanh-pho-hue-nam-hoc-2025-2026"
+  },
+  {
+    "group": "Tuyển sinh 10",
+    "year": "2025–2026",
+    "title": "Chuyên ĐH Khoa học Huế",
+    "url": "https://www.vietnamson.com/de-thi-tuyen-sinh-lop-10-chuyen-tin-thpt-chuyen-dh-khoa-hoc-hue-nam-hoc-2025-2026"
+  },
+  {
+    "group": "HSG THCS",
+    "year": "2025–2026",
+    "title": "HSG Tin học THCS (Scratch)",
+    "url": "https://www.vietnamson.com/de-thi-hsg-tin-hoc-thcs-scratch-thanh-pho-hue-nam-hoc-2025-2026"
+  },
+  {
+    "group": "HSG THCS",
+    "year": "2024–2025",
+    "title": "HSG Tin học lớp 9 (Scratch)",
+    "url": "https://www.vietnamson.com/de-thi-hsg-tin-hoc-lop-9-thanh-pho-hue-nam-hoc-2024-2025-scratch"
+  },
+  {
+    "group": "HSG THCS",
+    "year": "2023–2024",
+    "title": "HSG Tin học lớp 9 Thừa Thiên Huế",
+    "url": "https://www.vietnamson.com/de-thi-hsg-tin-hoc-lop-9-thua-thien-hue-nam-hoc-2023-2024"
+  },
+  {
+    "group": "HSG THCS",
+    "year": "2023–2024",
+    "title": "HSG lớp 9 cấp thành phố Huế",
+    "url": "https://www.vietnamson.com/de-thi-hsg-tin-hoc-lop-9-cap-thanh-pho-hue-nam-hoc-2023-2024-de-cap-thanh-pho"
+  },
+  {
+    "group": "HSG THCS",
+    "year": "2022–2023",
+    "title": "HSG Tin học lớp 9",
+    "url": "https://www.vietnamson.com/de-thi-hsg-tin-hoc-lop-9-thua-thien-hue-nam-hoc-2022-2023"
+  },
+  {
+    "group": "HSG THCS",
+    "year": "2020–2021",
+    "title": "HSG Tin học lớp 9",
+    "url": "https://www.vietnamson.com/de-thi-hsg-tin-hoc-lop-9-thua-thien-hue-nam-hoc-2020-2021"
+  },
+  {
+    "group": "Chọn đội tuyển quốc gia",
+    "year": "2026–2027",
+    "title": "Chọn đội tuyển HSGQG Huế",
+    "url": "https://www.vietnamson.com/de-thi-chon-doi-tuyen-hsg-quoc-gia-mon-tin-hoc-hue-nam-hoc-2026-2027"
+  },
+  {
+    "group": "HSG THPT",
+    "year": "2025–2026",
+    "title": "HSG Tin học THPT Huế (bản đánh máy lại)",
+    "url": "https://www.vietnamson.com/de-thi-hsg-tin-hoc-lop-12-hue-nam-hoc-2025-2026-ban-danh-may-lai"
+  },
+  {
+    "group": "Chọn đội tuyển quốc gia",
+    "year": "2023–2024",
+    "title": "Chọn đội tuyển HSGQG Thừa Thiên Huế",
+    "url": "https://www.vietnamson.com/de-thi-chon-doi-tuyen-hsg-quoc-gia-mon-tin-hoc-thua-thien-hue-nam-hoc-2023-2024"
+  },
+  {
+    "group": "HSG THPT",
+    "year": "2020–2021",
+    "title": "HSG Tin học THPT Thừa Thiên Huế",
+    "url": "https://www.vietnamson.com/de-thi-hsg-tin-hoc-lop-12-thua-thien-hue-nam-hoc-2020-2021"
+  },
+  {
+    "group": "Tin học trẻ",
+    "year": "2026",
+    "title": "Tin học trẻ Huế · Bảng A",
+    "url": "https://www.vietnamson.com/de-thi-tin-hoc-tre-tp-hue-nam-2026-bang-a"
+  },
+  {
+    "group": "Tin học trẻ",
+    "year": "2026",
+    "title": "Tin học trẻ Huế · Bảng B",
+    "url": "https://www.vietnamson.com/de-thi-tin-hoc-tre-tp-hue-nam-2026-bang-b"
+  },
+  {
+    "group": "Olympic khu vực",
+    "year": "2025",
+    "title": "Huế-ICT Challenge · Chung kết Junior",
+    "url": "https://www.vietnamson.com/de-thi-hue-ict-challenge-nam-2025-vong-chung-ket-khoi-junior-thcs-ban-in-tu-he-thong-cham"
+  },
+  {
+    "group": "Olympic khu vực",
+    "year": "2024",
+    "title": "Huế-ICT Challenge · Chung kết Junior",
+    "url": "https://www.vietnamson.com/de-thi-hue-ict-challenge-nam-2024-vong-chung-ket-khoi-junior-thcs"
+  },
+  {
+    "group": "Olympic khu vực",
+    "year": "2024",
+    "title": "Huế-ICT Challenge · Chung kết Nai (THPT)",
+    "url": "https://www.vietnamson.com/de-thi-hue-ict-challenge-nam-2024-vong-chung-ket-khoi-nai-thpt"
+  },
+  {
+    "group": "Olympic khu vực",
+    "year": "2024",
+    "title": "Huế-ICT Challenge · Sơ loại Junior",
+    "url": "https://www.vietnamson.com/de-thi-hue-ict-challenge-nam-2024-vong-so-loai-khoi-junior-thcs"
+  }
+];
+
+const trainingData = (() => {
+  const wiki = 'https://wiki.vnoi.info/';
+  const index = 'https://github.com/VNOI-Admin/vnoi_wiki/blob/master/Home.md';
+  const cp = 'https://cp-algorithms.com/';
+  const reference = topic => ({label:'VNOI Wiki',url:topic ? `${wiki}${topic}` : index});
+  const titles = ['Cốt lõi vòng trường','Trụ cột giải Nhì','Bứt phá giải Nhất'];
+  const states = {forgotten:'Quên sạch',learning:'Đang ôn',mastered:'Đã nắm',review:'Cần ôn lại'};
+  const verdicts = {todo:'Chưa làm',AC:'AC · Đúng',WA:'WA · Sai kết quả',TLE:'TLE · Quá thời gian',RTE:'RTE · Lỗi khi chạy'};
+  const tiers = {array:1,sort:1,prefix:1,binary:1,window:1,math:1,greedy:1,backup:1,dp:2,graph:2,'advanced-dp':2,weighted:2,range:2};
+  const refs = {array:'vi/algo/basic/computational-complexity',prefix:'algo/data-structures/prefix-sum-and-difference-array',binary:'algo/basic/binary-search',backup:'algo/basic/backtracking.md',graph:'vi/algo/graph-theory/breadth-first-search',dp:'vi/algo/dp',dsu:'algo/graph-theory/minimum-spanning-tree',lca:'algo/data-structures/lca-binlift.md'};
+  const extra = [
+    ['cpp',1,'C++17/20, STL & nhập xuất tệp','Ôn vector, pair, map, set, priority_queue, sort và long long. Dùng freopen đúng tên đề, kể cả phần mở rộng và chữ hoa/thường.','Biên dịch C++17 và chạy thử một chương trình có .INP/.OUT độc lập.','https://cpp-ref.vnoi.info/'],
+    ['monotonic',2,'Stack & deque đơn điệu','Dùng stack tìm phần tử gần nhất, dùng deque lấy min/max trên cửa sổ. Mỗi chỉ số được thêm và bỏ tối đa một lần.','Tự viết hai biến thể xử lý các giá trị bằng nhau.',`${cp}data_structures/stack_queue_modification.html`],
+    ['dsu',2,'DSU & cây khung nhỏ nhất','Nén đường đi, gộp theo kích thước và duyệt cạnh tăng dần bằng Kruskal.','Tính tổng trọng số cây khung, phát hiện khi đồ thị chưa liên thông.',`${cp}data_structures/disjoint_set_union.html`],
+    ['strings',2,'Hash xâu & KMP','Tính tiền tố KMP, tìm mẫu chồng lấn và hiểu xác suất va chạm của rolling hash.','Giải bài tìm mọi vị trí mẫu trong xâu và tự kiểm tra khi mẫu dài hơn xâu.',`${cp}string/prefix-function.html`],
+    ['advanced-dp-3',3,'DP bitmask, trên cây & chữ số','Biểu diễn tập bằng bitmask, gộp trạng thái từ con lên cha và dùng trạng thái tight trong DP chữ số.','Tự chọn trạng thái và độ phức tạp trước khi viết code.',`${cp}dynamic_programming/intro-to-dp.html`],
+    ['advanced-graph',3,'DAG, topo, khớp/cầu & SCC','Dùng thứ tự topo cho DAG. Phân biệt low-link trên đồ thị vô hướng và SCC của đồ thị có hướng.','Giải thích được cạnh cha, cạnh ngược và tình huống nhiều cạnh song song.',`${cp}graph/strongly-connected-components.html`],
+    ['lca',3,'LCA & binary lifting','Tiền xử lý tổ tiên 2^k và độ sâu. Cân bằng độ sâu trước khi nhảy để tìm tổ tiên chung.','Tính khoảng cách hai đỉnh từ LCA, thử khi một đỉnh là tổ tiên của đỉnh kia.',`${cp}graph/lca_binary_lifting.html`],
+    ['sweep',3,'Quét đường thẳng','Đưa đoạn về các sự kiện, chọn thứ tự cho các sự kiện trùng tọa độ và duy trì tập hoạt động.','Tự giải thích quy ước đoạn đóng/mở qua test trùng đầu mút.',`${cp}geometry/length-of-segments-union.html`],
+    ['math-3',3,'Toán trung cấp','Ôn lũy thừa nhanh, tổ hợp, nghịch đảo modulo khi đủ điều kiện và phân tích thừa số nhiều truy vấn.','Tự kiểm tra điều kiện lấy nghịch đảo và xử lý trường hợp chia hết.',`${cp}algebra/binary-exp.html`],
+    ['stress',3,'Sinh test & chiến thuật nhóm điểm','Viết lời giải vét cạn từ ràng buộc nhỏ, sinh test có seed và so kết quả với lời giải tối ưu.','Lưu test phản ví dụ nhỏ nhất và giải thích một nhóm test còn bỏ.',index],
+  ].map(([id,tier,title,learn,check,url]) => ({id,tier,title,summary:check,learn,check,url,source:url === index ? 'VNOI Wiki' : url.includes('cpp-ref') ? 'VNOI C++' : 'CP-Algorithms',icon:'target',vnoi:reference()}));
+  const topics = [...study.curriculum.map(topic => ({...topic,tier:tiers[topic.id]})),...extra].map(topic => ({...topic,vnoi:reference(refs[topic.id])})).sort((a,b) => a.tier - b.tier);
+  const roadmapNames = ['Khái niệm cơ bản','Thuật toán cơ bản 1','Số học cơ bản','Phân tích độ phức tạp','Thuật toán sắp xếp','Thuật toán cơ bản 2','Cấu trúc dữ liệu cơ bản 1','Cấu trúc dữ liệu cơ bản 2','Đồ thị cơ bản','Đường đi ngắn nhất','Đồ thị trung cấp','Cây trung cấp','Xử lý xâu cơ bản','Hình học tính toán','Quy hoạch động trung cấp','Chia căn','Toán trung cấp','Kỹ năng thi đấu','Lý thuyết trò chơi','Đồ thị nâng cao','Cây nâng cao 1','Chuyên đề bổ sung','Luồng trên mạng','Toán nâng cao','Xâu nâng cao','Cây nâng cao 2','Quy hoạch động nâng cao'];
+  // The text outline groups complexity with the introductory techniques on this site.
+  const roadmap = roadmapNames.filter(name => name !== 'Phân tích độ phức tạp').map((title,i) => ({title,order:i+1}));
+  const seed = (id, title, topic, platform, url, level='Cơ bản') => ({id,title,topic,source:platform,url,level});
+  const csp = (id,title,topic,level) => seed(`csp-${id}`,title,topic,'CSP OJ',`https://csp.vnoi.info/problem/${id}`,level);
+  const marisa = (id,title,topic,level) => seed(`marisa-${id}`,title,topic,'MarisaOJ',`https://marisaoj.com/problem/${id}`,level);
+  const vnoj = (id,title,topic,level) => seed(`vnoj-${id}`,title,topic,'VNOJ',`https://oj.vnoi.info/problem/${id}`,level);
+  const cses = (id,title,topic,level) => seed(`cses-${id}`,title,topic,'CSES',`https://cses.fi/problemset/task/${id}/`,level);
+  const huePaper = hueArchive.find(entry => entry.group === 'HSG THPT' && entry.year === '2025–2026').url;
+  const extraExercises = [
+    csp('newbie_tonghaiso','Tổng hai số','cpp'), csp('htr_b1_1','Bậc thang cao nhất','array'), csp('string_strcmp','So sánh xâu','array'), csp('lmh_intsle','Giải hệ','array'),
+    csp('htr_b1_7','Cặp số bằng nhau','sort'), csp('htr_b1_5','MEX','sort'), csp('htr_b1_6','Chênh lệch k','binary','Vận dụng'), csp('htr_b1_8','Cặp số bằng nhau 2','sort','Vận dụng'),
+    csp('contest10_haiuoc','Hai ước','math'), csp('lmh_sigmamax','Số ước số','math','Vận dụng'), csp('newbie_uocso','Số có nhiều ước nhất của dãy','math','Vận dụng'),
+    csp('segcover2','Đếm đoạn thẳng không giao nhau','greedy','Vận dụng'), csp('lmh_frogpath','Đường đi của ếch','dp','Vận dụng'), csp('lmh_lcis','Dãy con tăng chung dài nhất','advanced-dp','Nâng cao'),
+    vnoj('hsg_hue_v2_2324_coprime','Huế 2024 · Số (COPRIME)','math','Nâng cao'),
+    vnoj('hsg_hue_v2_2324_board','Huế 2024 · Biến đổi bảng','greedy','Vận dụng'), vnoj('hsg_hue_v2_2324_maze','Huế 2024 · Khám phá mê cung','graph','Nâng cao'), vnoj('hsg_hue_v2_2324_tree','Huế 2024 · Cây','advanced-graph','Nâng cao'),
+    marisa(340,'Maximum GCD','math','Vận dụng'), marisa(115,'Đếm thành phần liên thông','graph','Vận dụng'), marisa(260,'Truy vấn cây','range','Nâng cao'),
+    seed('hue-number','Huế 2025–2026 · NUMBER','math','Đề Huế',huePaper,'Vận dụng'), seed('hue-table','Huế 2025–2026 · TABLE','dp','Đề Huế',huePaper,'Vận dụng'),
+    seed('hue-fence','Huế 2025–2026 · FENCE','dsu','Đề Huế',huePaper,'Nâng cao'), seed('hue-grow','Huế 2025–2026 · GROW','range','Đề Huế',huePaper,'Nâng cao'),
+    cses(1142,'Advertisement','monotonic','Vận dụng'), cses(1753,'String Matching','strings','Vận dụng'), cses(1731,'Word Combinations','strings','Nâng cao'),
+    cses(1653,'Elevator Rides','advanced-dp-3','Nâng cao'), cses(1130,'Tree Matching','advanced-dp-3','Nâng cao'), cses(2220,'Counting Numbers','advanced-dp-3','Nâng cao'),
+    cses(1679,'Course Schedule','advanced-graph','Vận dụng'), cses(1683,'Planets and Kingdoms','advanced-graph','Nâng cao'), cses(1688,'Company Queries II','lca','Nâng cao'),
+    cses(1095,'Exponentiation','math-3','Vận dụng'), cses(1712,'Exponentiation II','math-3','Nâng cao'),
+  ];
+  const sources = [
+    ['CSP OJ','Bài tập & chấm','Bài tiếng Việt để lấy lại phản xạ mảng, số học, xâu và sắp xếp.','https://csp.vnoi.info/problems/','Mở CSP OJ'],
+    ['MarisaOJ','Bài tập & chấm','Luyện theo mô-đun số học cơ bản và xem lời giải sau khi tự thử.','https://marisaoj.com/module/17','Mở mô-đun số học'],
+    ['VietnamSon OJ','Bài tập & chấm','Bài và kỳ thi thử do VietnamSon tổ chức.','https://oj.vietnamson.com/','Mở trình chấm'],
+    ['VNOI Roadmap','Lý thuyết','Đi đến mục lục VNOI để đối chiếu các chặng và bài tập.','https://roadmap.sh/r/vnoi-roadmap','Mở roadmap gốc'],
+    ['VJudge','Bài tập & chấm','Tìm hoặc ghép đề, thêm bài theo mã từ các OJ được hỗ trợ.','https://vjudge.net/','Mở VJudge'],
+    ['Kho đề Tin học các tỉnh','Đề Huế','Đề thi đối chiếu từ Quảng Trị, Đà Nẵng và các tỉnh. Với đề PDF, tìm đề trên OJ hoặc tự đối chiếu test.','https://github.com/zukahai/provincial-informatics-exam-questions','Mở kho đề GitHub'],
+    ['Khung năm học Huế 2026–2027','Đề Huế','Quyết định 2831/QĐ-UBND về khung năm học của thành phố.','https://hue.gov.vn/Trang-chu/He-thong-van-ban-phap-luat/cq/9ddd4f71-8d11-41b4-b1aa-6d98088e2c49/vb/62749','Mở văn bản'],
+  ];
+  const phases = [
+    {title:'Phục hồi phản xạ', window:'7/12/2026 – 17/1/2027', hours:'10–12 giờ/tuần', outcome:'Làm chắc bài nhập môn, mảng và số học. Tự giải lại NUMBER trong khoảng 25 phút.', weeks:[
+      ['C++17, STL & khảo sát',['cpp','array'],['Làm bộ 5 bài khảo sát trong 120 phút và ghi 2 điểm yếu','Viết thử chương trình .INP/.OUT và kiểm tra tràn số','Làm 3 bài nhập môn trên CSP OJ']],
+      ['Đệ quy, quay lui & vét cạn',['backup'],['Làm 2 bài vét cạn hoặc quay lui','Viết một lời giải code trâu cho dữ liệu nhỏ','Làm lại một bài khảo sát sau 3 ngày']],
+      ['Số học và xử lý dãy',['math','sort'],['Luyện GCD, sàng, đếm ước và kiểm tra nguyên tố','Làm 4 bài số học trên CSP OJ hoặc MarisaOJ','Đọc đề NUMBER và thử giải trong 25 phút']],
+      ['Sắp xếp & tham lam',['sort','greedy'],['Làm 2 bài tần suất và sắp xếp','Làm 2 bài chọn đoạn','Tự tìm phản ví dụ cho một tiêu chí tham lam sai']],
+      ['Tổng tiền tố & hai con trỏ',['prefix','window'],['Giải truy vấn tổng đoạn 1D và một bài dùng mảng hiệu','Giải 2 bài hai con trỏ','Giảm tải còn một buổi bài trộn và một buổi chữa nếu thi học kỳ']],
+      ['Tìm kiếm nhị phân & chốt nền',['binary','cpp'],['Làm một bài tìm vị trí và một bài nhị phân đáp án','Tự kiểm tra mẫu nhập xuất trên máy thi','Làm lại NUMBER và ghi thời gian']],
+    ]},
+    {title:'Chốt vòng trường & qua Tết',window:'18/1 – 28/2/2027',hours:'10–14 giờ/tuần · Tết khoảng 45 phút/ngày',outcome:'Thi thử lần đầu trước 24/1. Hoàn tất bốn đề luyện theo dạng Huế, điều chỉnh theo ngày thi trường.',weeks:[
+      ['DP, BFS/DFS & đề thử 1',['dp','graph'],['Làm 1 bài DP lưới và 1 bài BFS/DFS','Thi thử 150 phút trước hoặc vào 24/1','Xin giáo viên bồi dưỡng đề trường, thời lượng và chỉ tiêu tuyển']],
+      ['Đề thử 2 & sửa lỗi nộp',['dp','cpp'],['Làm đề mới đúng thời lượng luyện','Dùng checklist tên bài, tệp và test biên','Ghi hai lỗi tốn điểm vào sổ tay']],
+      ['Giữ nhịp quanh Tết',['sort','prefix'],['Dành khoảng 45 phút/ngày cho bài tới lịch ôn','Làm lại hai bài từng sai từ đầu','Xác nhận lịch thi và lịch nghỉ của trường']],
+      ['Đề thử 3',['graph','backup'],['Làm 150 phút và ưu tiên hai bài vừa sức','Thử lấy điểm một nhóm dữ liệu nhỏ','Ghi điểm từng bài và sửa một lỗi cài đặt']],
+      ['Đề thử 4 / tuần thi',['cpp','dp'],['Dùng đề thứ tư nếu lịch trường cho phép','Kiểm tra môi trường máy, kiểu số và tên tệp','Ôn lại hai bài dễ mất điểm']],
+      ['Chữa vòng chọn',['backup','graph'],['Làm lại bài bỏ dở bằng dữ liệu nhỏ','Đối chiếu lời giải và tự viết bản tối ưu','Chọn hai chuyên đề yếu cho tháng 3']],
+    ]},
+    {title:'Mở rộng kiến thức để tranh giải Nhì',window:'1/3 – 30/5/2027',hours:'12–14 giờ/tuần',outcome:'Luyện trọn đề phổ thông Huế 2025–2026, dùng đề sát trình độ để tiến đến khoảng 2,5–3/4 bài.',weeks:[
+      ['DSU cơ bản',['dsu']],['Stack đơn điệu',['monotonic']],['Deque và cửa sổ',['monotonic','window']],['Dijkstra',['weighted']],['Kruskal & đề trộn',['dsu','weighted']],['Fenwick',['range']],['Segment tree',['range']],['Hash xâu',['strings']],['KMP',['strings']],['Huế · NUMBER & TABLE',['math','dp']],['Huế · FENCE & GROW',['dsu','range']],['Đề Huế cũ & đề tương đương',['prefix','advanced-dp']],['Đo lại phong độ sau học kỳ',['dp','weighted']],
+    ]},
+    {title:'Tăng tốc mùa hè',window:'31/5 – 29/8/2027',hours:'22–28 giờ/tuần',outcome:'Hai đề 150 phút mỗi tuần nếu lịch học cho phép. Chữa đề ở buổi kế tiếp và đối chiếu với code trâu.',weeks:[
+      ['Bắt đầu sinh test',['stress']],['DP bitmask',['advanced-dp-3']],['Luyện DP bitmask',['advanced-dp-3','stress']],['DP trên cây',['advanced-dp-3','graph']],['DP chữ số',['advanced-dp-3','math-3']],['DAG & topo',['advanced-graph']],['Khớp và cầu',['advanced-graph']],['SCC',['advanced-graph']],['LCA',['lca']],['Quét đoạn & sự kiện',['sweep']],['Sweep line kết hợp cấu trúc dữ liệu',['sweep','range']],['Toán trung cấp',['math-3']],['Đề phối hợp và đo thời gian',['stress','advanced-dp-3']],
+    ]},
+    {title:'Ổn định phong độ trước kỳ thi',window:'30/8 – đầu tháng 10/2027',hours:'12–15 giờ/tuần',outcome:'Giữ bài chắc điểm, tối ưu nhóm test bài khó và ôn sổ tay lỗi trong tuần cuối.',weeks:[
+      ['Đề mới và chiến thuật 15–60–65–10',['stress']],['Khóa điểm hai bài đầu',['cpp','greedy']],['Lấy điểm từng nhóm test',['backup','stress']],['Luyện đúng cấu hình máy thi',['cpp']],['Đo ba kết quả gần nhất',['stress']],['Rà lỗi trước ngày thi',[] ,['Đối chiếu ngày thi đã xác nhận với trường','Ôn sổ tay, 3 bài từng sai và checklist tên tệp','Chuẩn bị đường đi và giờ có mặt theo giấy báo']],
+    ]},
+  ];
+  let weekNo = 0;
+  const weeks = phases.flatMap((phase,phaseIndex) => phase.weeks.map(([title,topicIds,tasks]) => {
+    const id = `p-w${++weekNo}`;
+    const start = new Date(Date.UTC(2026,11,7 + (weekNo-1)*7)).toISOString().slice(0,10);
+    const end = new Date(Date.UTC(2026,11,13 + (weekNo-1)*7)).toISOString().slice(0,10);
+    const defaultTasks = phaseIndex === 2 ? ['Ôn lý thuyết và tự code lại ví dụ','Làm 3 bài theo chuyên đề tuần này','Làm một phần đề phối hợp và ghi lỗi'] : phaseIndex === 3 ? ['Tự làm 2 phiên thi thử 150 phút','Giải bù bài mất nhiều điểm nhất','Đối chiếu một lời giải với code trâu'] : ['Làm 2 đề 150 phút theo cấu hình thi','Rà thời gian và điểm từng bài','Ôn lại một lỗi đã lặp trong nhật ký'];
+    return {id,number:weekNo,start,end,title,phase:phaseIndex,topicIds,tasks:tasks||defaultTasks};
+  }));
+  const checklist = ['Kiểu số đủ lớn, kiểm tra cả phép nhân trung gian','Kích thước mảng, chỉ số và khởi tạo đúng','Đúng tên tệp .INP/.OUT theo đề','Độ phức tạp phù hợp giới hạn thời gian của đề','Thử giá trị biên nhỏ nhất, N = 0 hoặc 1 nếu đề cho phép'];
+  return {topics,titles,states,verdicts,roadmap,weeks,phases,extraExercises,sources,checklist,marisa,vnoj,seed};
+})();
+
+const cppTemplates = [
+  {id:'file-io',title:'Fast I/O & freopen',hint:'Chạy thông thường bằng stdin/stdout. Bật USE_FILES và sửa tên tệp theo đề khi luyện chế độ tệp.',code:`#include <cstdio>
+#include <iostream>
+
+int main() {
+#ifdef USE_FILES
+    if (!std::freopen("TENBAI.INP", "r", stdin)) return 1;
+    if (!std::freopen("TENBAI.OUT", "w", stdout)) return 1;
+#endif
+    std::ios::sync_with_stdio(false);
+    std::cin.tie(nullptr);
+
+    long long a, b;
+    if (std::cin >> a >> b) std::cout << a + b << '\\n';
+}`},
+  {id:'sieve',title:'Sàng Eratosthenes',hint:'Đánh dấu nguyên tố từ 0 đến n. Thời gian O(n log log n), bộ nhớ O(n).',code:`#include <vector>
+
+std::vector<bool> sieve(int n) {
+    std::vector<bool> prime(n + 1, true);
+    prime[0] = false;
+    if (n >= 1) prime[1] = false;
+    for (int p = 2; p <= n / p; ++p) {
+        if (!prime[p]) continue;
+        for (long long j = 1LL * p * p; j <= n; j += p)
+            prime[j] = false;
+    }
+    return prime;
+}`},
+  {id:'dsu',title:'DSU',hint:'Đỉnh đánh số 0 đến n−1. unite trả false nếu hai đỉnh đã chung tập.',code:`#include <algorithm>
+#include <numeric>
+#include <vector>
+
+struct DSU {
+    std::vector<int> parent, size;
+    explicit DSU(int n) : parent(n), size(n, 1) {
+        std::iota(parent.begin(), parent.end(), 0);
+    }
+    int find(int u) {
+        return u == parent[u] ? u : parent[u] = find(parent[u]);
+    }
+    bool unite(int u, int v) {
+        u = find(u);
+        v = find(v);
+        if (u == v) return false;
+        if (size[u] < size[v]) std::swap(u, v);
+        parent[v] = u;
+        size[u] += size[v];
+        return true;
+    }
+};`},
+  {id:'dijkstra',title:'Dijkstra',hint:'Dành cho trọng số không âm. Đỉnh không tới được có khoảng cách INF, chọn INF lớn hơn mọi khoảng cách hữu hạn của đề.',code:`#include <functional>
+#include <queue>
+#include <utility>
+#include <vector>
+
+using Edge = std::pair<int, long long>; // (dinh den, trong so)
+constexpr long long INF = 1LL << 62;
+
+std::vector<long long> dijkstra(int source,
+        const std::vector<std::vector<Edge>>& graph) {
+    using State = std::pair<long long, int>;
+    std::vector<long long> dist(graph.size(), INF);
+    std::priority_queue<State, std::vector<State>, std::greater<State>> pq;
+    dist[source] = 0;
+    pq.push({0, source});
+    while (!pq.empty()) {
+        const auto [d, u] = pq.top();
+        pq.pop();
+        if (d != dist[u]) continue;
+        for (auto [v, w] : graph[u]) {
+            if (w > INF - d || d + w >= dist[v]) continue;
+            dist[v] = d + w;
+            pq.push({dist[v], v});
+        }
+    }
+    return dist;
+}`},
+  {id:'segment-tree',title:'Segment Tree tổng đoạn',hint:'Gán một điểm, tính tổng đoạn nửa mở [l, r) theo chỉ số 0. Mỗi thao tác O(log n).',code:`#include <vector>
+
+struct SegmentTree {
+    int base = 1;
+    std::vector<long long> t;
+    explicit SegmentTree(const std::vector<long long>& a) {
+        while (base < static_cast<int>(a.size())) base *= 2;
+        t.assign(2 * base, 0);
+        for (int i = 0; i < static_cast<int>(a.size()); ++i)
+            t[base + i] = a[i];
+        for (int i = base - 1; i > 0; --i)
+            t[i] = t[2 * i] + t[2 * i + 1];
+    }
+    void set(int i, long long value) {
+        t[i += base] = value;
+        while ((i /= 2) != 0) t[i] = t[2 * i] + t[2 * i + 1];
+    }
+    long long sum(int l, int r) const {
+        long long result = 0;
+        for (l += base, r += base; l < r; l /= 2, r /= 2) {
+            if (l % 2) result += t[l++];
+            if (r % 2) result += t[--r];
+        }
+        return result;
+    }
+};`},
+];
+
+const trainingState = (() => {
+  const {weeks, topics, extraExercises, states, verdicts, checklist} = trainingData;
+  const exercises = [...study.exercises,...extraExercises];
+  const dates = {school:'2027-02-20',tet:'2027-02-06',city:'2027-10-02'};
+  const steps = [3,7,21];
+  const outcomes = ['WA','TLE','RTE'];
+  const format = new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Ho_Chi_Minh',year:'numeric',month:'2-digit',day:'2-digit'});
+  const weekTaskIds = weeks.flatMap(week => week.tasks.map((_,index) => `${week.id}-${index}`));
+  const legacyTaskIds = study.plan.flatMap(week => week.tasks.map((_,index) => `${week.id}-${index}`));
+  const record = value => value && typeof value === 'object' && !Array.isArray(value) ? value : {};
+  const list = value => Array.isArray(value) ? value : [];
+  const string = (value,n=400) => typeof value === 'string' ? value.trim().slice(0,n) : '';
+  const validDate = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && Number.isFinite(Date.parse(value)) && new Date(value).toISOString().slice(0,10) === value;
+  const date = value => validDate(value) ? value : '';
+  const mapBoolean = (map,allowed) => Object.fromEntries(allowed.filter(id => map?.[id] === true).map(id => [id,true]));
+  const identifier = value => typeof value === 'string' && /^[\w-]{1,100}$/.test(value);
+  const within = (value,min,max) => Number.isFinite(value) && value >= min && value <= max;
+  const cleanNumber = value => Math.round((value + Number.EPSILON) * 100) / 100;
+  const plusDays = (day,amount) => new Date(Date.parse(day) + amount*86400000).toISOString().slice(0,10);
+  const delta = (from,to) => Math.round((Date.parse(to) - Date.parse(from))/86400000);
+  const uuid = () => globalThis.crypto?.randomUUID?.() || `${Date.now()}-${Math.random().toString(36).slice(2,10)}`;
+  function today(now = new Date()) {
+    const parts = Object.fromEntries(format.formatToParts(now).map(part => [part.type,part.value]));
+    return `${parts.year}-${parts.month}-${parts.day}`;
+  }
+  function url(value) {
+    if (typeof value !== 'string' || value.length > 1200) return '';
+    try { const parsed = new URL(value.trim()); return parsed.protocol === 'https:' && !parsed.username && !parsed.password ? parsed.href : ''; } catch { return ''; }
+  }
+  function platform(link) {
+    const host = new URL(link).hostname.replace(/^www\./,'');
+    return ({'csp.vnoi.info':'CSP OJ','oj.vnoi.info':'VNOJ','marisaoj.com':'MarisaOJ','cses.fi':'CSES','atcoder.jp':'AtCoder','vjudge.net':'VJudge','vietnamson.com':'Đề Huế','oj.vietnamson.com':'VietnamSon OJ'})[host] || 'Nguồn khác';
+  }
+  function defaultTimer(duration=150) { return {mode:'idle',duration,remaining:duration*60,endsAt:0,alerted:0}; }
+  function settings(value) { return {schoolDate:date(value?.schoolDate),cityDate:date(value?.cityDate),sound:value?.sound !== false}; }
+  function defaults() { return {schema:2,settings:settings(),tasks:{},legacyTasks:{},topics:{},problems:{},custom:[],mistakes:[],mock_exams:[],days:{},checklist:[],timer:defaultTimer()}; }
+  function timer(value) {
+    const d = within(value?.duration,1,300) ? Math.round(value.duration) : 150;
+    if (!['running','paused','done'].includes(value?.mode)) return defaultTimer(d);
+    if (!within(value.remaining,0,d*60)) return defaultTimer(d);
+    if (value.mode === 'running' && !within(value.endsAt,0,Date.now()+d*60000+60000)) return defaultTimer(d);
+    return {mode:value.mode,duration:d,remaining:Math.round(value.remaining),endsAt:value.mode === 'running' ? value.endsAt : 0,alerted:within(value.alerted,0,4) ? Math.floor(value.alerted) : 0};
+  }
+  function mockExam(value) {
+    if (!identifier(value?.id) || !validDate(value.date)) return null;
+    const title = string(value.exam_name || value.title,90);
+    const scores = list(value.problem_scores);
+    const caps = list(value.problem_max);
+    let total = value.total_score ?? value.score;
+    const detailed = scores.length === 4 && caps.length === 4 && caps.every(x=>within(x,0,20)) && caps.reduce((a,b)=>a+Math.round(b*100),0) === 2000 && scores.every((x,i)=>within(x,0,caps[i]));
+    if (detailed) total = cleanNumber(scores.reduce((sum,x)=>sum+x,0));
+    if (!title || !within(total,0,20)) return null;
+    return {id:value.id,exam_name:title,date:value.date,duration_minutes:within(value.duration_minutes,1,300) ? Math.round(value.duration_minutes) : 150,problem_scores:detailed ? scores.map(cleanNumber) : [],problem_max:detailed ? caps.map(cleanNumber) : [],total_score:cleanNumber(total),notes:string(value.notes||value.note,1200),subtasks:string(value.subtasks,1000)};
+  }
+  function problemRecord(value) {
+    if (!Object.hasOwn(verdicts,value?.status)) return null;
+    const next = date(value.next_review_date);
+    const stage = [0,1,2,3].includes(value.stage) ? value.stage : 0;
+    return {status:value.status,solve_date:date(value.solve_date),last_attempt:date(value.last_attempt),next_review_date:stage < 3 ? next : '',stage,root_cause:string(value.root_cause,150),lesson_learned:string(value.lesson_learned,500)};
+  }
+  function hydrate(input) {
+    if (!input || ![1,2].includes(input.schema)) throw new Error('Sai định dạng bản sao tiến độ.');
+    const latest = defaults();
+    if (input.schema === 1) {
+      latest.settings = settings(input);
+      latest.legacyTasks = mapBoolean(input.tasks,legacyTaskIds);
+      latest.topics = Object.fromEntries(topics.filter(topic => input.mastered?.[topic.id] === true).map(topic=>[topic.id,{status:'mastered',last_practiced:''}]));
+      latest.problems = Object.fromEntries(exercises.filter(item => input.solved?.[item.id] === true).map(item => [item.id,problemRecord({status:'AC'})]));
+      latest.mock_exams = list(input.exams).map(mockExam).filter(Boolean);
+      return latest;
+    }
+    if (!Array.isArray(input.mock_exams) || typeof input.tasks !== 'object' || !input.settings) throw new Error('Bản sao tiến độ bị thiếu dữ liệu.');
+    latest.settings = settings(input.settings);
+    latest.tasks = mapBoolean(input.tasks,weekTaskIds);
+    latest.legacyTasks = mapBoolean(input.legacyTasks,legacyTaskIds);
+    latest.topics = Object.fromEntries(topics.flatMap(({id}) => {
+      const entry = record(input.topics)[id];
+      return Object.hasOwn(states,entry?.status) ? [[id,{status:entry.status,last_practiced:date(entry.last_practiced)}]] : [];
+    }));
+    const used = new Set(exercises.map(item=>item.id));
+    latest.custom = list(input.custom).slice(0,5000).flatMap(item => {
+      const link = url(item?.url);
+      const title = string(item?.title,110);
+      if (!link || !title || !identifier(item.id) || !item.id.startsWith('own-') || used.has(item.id)) return [];
+      used.add(item.id);
+      return [{id:item.id,title,url:link,topic:topics.some(topic=>topic.id===item.topic) ? item.topic : '',level:['Cơ bản','Vận dụng','Nâng cao'].includes(item.level) ? item.level : 'Vận dụng',source:platform(link)}];
+    });
+    latest.problems = Object.fromEntries(Object.entries(record(input.problems)).flatMap(([id,value]) => {
+      const normalized = used.has(id) && problemRecord(value);
+      return normalized ? [[id,normalized]] : [];
+    }));
+    latest.mistakes = list(input.mistakes).slice(0,12000).filter(item => item && identifier(item.id) && used.has(item.problem_id) && validDate(item.date) && outcomes.includes(item.verdict)).map(item=>({id:item.id,problem_id:item.problem_id,date:item.date,verdict:item.verdict,root_cause:string(item.root_cause,150),lesson_learned:string(item.lesson_learned,500)}));
+    latest.days = Object.fromEntries(Object.entries(record(input.days)).filter(([day,mark])=>validDate(day) && mark === true));
+    latest.mock_exams = list(input.mock_exams).slice(0,5000).map(mockExam).filter(Boolean);
+    latest.checklist = [...new Set(list(input.checklist).filter(i=>Number.isInteger(i)&&i>=0&&i<checklist.length))];
+    latest.timer = timer(input.timer);
+    return latest;
+  }
+  function markDay(state,day=today()) { state.days[day] = true; }
+  function weeklySolved(state,day=today()) {
+    const weekday = (new Date(day).getUTCDay()+6)%7;
+    const monday = plusDays(day,-weekday);
+    return Object.values(state.problems).filter(entry=>entry.solve_date && entry.solve_date >= monday && entry.solve_date <= day).length;
+  }
+  function streak(state,day=today()) {
+    let current = state.days[day] ? day : plusDays(day,-1);
+    let count = 0;
+    while (state.days[current]) { count++; current = plusDays(current,-1); }
+    return count;
+  }
+  function schedule(state,id,day=today()) {
+    const entry = state.problems[id] || problemRecord({status:'todo'});
+    if (entry.next_review_date) return false;
+    state.problems[id] = {...entry,stage:0,next_review_date:plusDays(day,steps[0])};
+    return true;
+  }
+  function due(state,day=today()) {
+    return Object.entries(state.problems).filter(([,entry])=>entry.next_review_date && entry.next_review_date<=day).sort((a,b)=>a[1].next_review_date.localeCompare(b[1].next_review_date));
+  }
+  function completeReview(state,id,day=today()) {
+    const entry = state.problems[id];
+    if (!entry?.next_review_date || entry.next_review_date > day) return false;
+    entry.stage++;
+    entry.next_review_date = entry.stage < steps.length ? plusDays(day,steps[entry.stage]-steps[entry.stage-1]) : '';
+    markDay(state,day);
+    return true;
+  }
+  function logAttempt(state,id,status,rootCause,lesson,priority,day=today()) {
+    const entry = state.problems[id] || problemRecord({status:'todo'});
+    const root = string(rootCause,150);
+    const note = string(lesson,500);
+    state.problems[id] = {...entry,status,root_cause:root,lesson_learned:note,last_attempt:status==='todo' ? entry.last_attempt : day,solve_date:entry.solve_date || (status==='AC' ? day : '')};
+    if (status !== 'todo') markDay(state,day);
+    if (outcomes.includes(status)) state.mistakes.unshift({id:uuid(),problem_id:id,date:day,verdict:status,root_cause:root,lesson_learned:note});
+    if (outcomes.includes(status)||priority) schedule(state,id,day);
+  }
+  return {exercises,dates,steps,outcomes,today,validDate,plusDays,delta,url,platform,defaults,defaultTimer,hydrate,mockExam,markDay,weeklySolved,streak,schedule,due,completeReview,logAttempt,uuid};
+})();
+
+function dashboardV2() {
+  const week = currentWeek();
+  const count = doneCount(week);
+  const due = trainingState.due(state);
+  const s = trainingState;
+  const milestones = [
+    ['Vòng chọn cấp trường',state.settings.schoolDate || s.dates.school,state.settings.schoolDate ? 'Ngày bạn đã đặt' : 'Mốc luyện dự kiến','calendar'],
+    ['Mùng 1 Tết Đinh Mùi',s.dates.tet,'Ngày dương lịch','calendar'],
+    ['HSG thành phố Huế',state.settings.cityDate || s.dates.city,state.settings.cityDate ? 'Ngày bạn đã đặt' : 'Mốc luyện dự kiến','target'],
+  ];
+  return `<section class="hero phase-hero" aria-labelledby="hero-title"><div class="hero-media"></div><div class="hero-grid"></div><div class="hero-inner"><div class="hero-kicker"><span></span> Lớp 11 · Huế · Bảng phổ thông</div><h1 id="hero-title">Đường đua<br>Tin học Huế <em>2027</em></h1><p>Vòng chọn tháng 2. Mục tiêu Nhì hoặc Nhất cấp thành phố.</p><div class="button-row"><a class="button light" href="#lo-trinh/${week.id}">${icon('route')} Mở tuần hiện tại</a><a class="button ghost" href="#bai-tap/khao-sat">Làm bài khảo sát</a></div></div></section>
+  <div class="metrics milestones">${milestones.map(([label,day,note,mark])=>{
+    const days = s.delta(s.today(),day);
+    return `<section class="metric"><span class="metric-icon">${icon(mark)}</span><div><span class="metric-name">${label}</span><strong>${days === 0 ? 'Hôm nay' : days < 0 ? 'Đã qua' : `Còn ${days} ngày`}</strong><small>${dateLabel(day)} · ${note}</small></div></section>`;
+  }).join('')}</div>
+  <div class="metrics study-metrics">${[['Đã AC tuần này',s.weeklySolved(state),'Tính từ thứ Hai','code'],['Chuỗi ngày học',`${s.streak(state)} ngày`,'Theo hoạt động đã ghi','victory'],['Bài cần ôn',due.length,'Ôn theo lịch 3–7–21','timer'],['Kiến thức đã nắm',`${Object.values(state.topics).filter(topic=>topic.status==='mastered').length}/${trainingData.topics.length}`,'Tự đánh giá','book']].map(([name,value,tip,mark])=>`<div class="metric"><span class="metric-icon">${icon(mark)}</span><div><span class="metric-name">${name}</span><strong>${value}</strong><small>${tip}</small></div></div>`).join('')}</div>
+  <div class="dash-grid"><section class="panel weekly"><header class="panel-header"><div><span class="eyebrow">Tuần ${week.number} · ${weekRange(week)}</span><h2>${esc(week.title)}</h2></div></header><p>${esc(trainingData.phases[week.phase].hours)}</p><div class="progress-caption"><span>Việc đã làm</span><strong>${count}/${week.tasks.length}</strong></div>${progress(count,week.tasks.length,'Việc đã làm trong tuần')}<div class="checklist">${weekTasks(week)}</div><a class="text-link" href="#lo-trinh/${week.id}">Xem chi tiết tuần</a></section>
+  <section class="panel review-summary"><header class="panel-header"><div><span class="eyebrow">Lặp lại ngắt quãng</span><h2>Bài cần code lại hôm nay</h2></div><span class="metric-icon">${icon('timer')}</span></header>${due.length ? `<ul class="due-list">${due.slice(0,4).map(([id,item])=>`<li><a href="#bai-tap/${esc(id)}">${esc(findProblem(id)?.title || id)}</a><span>${dateLabel(item.next_review_date)}</span></li>`).join('')}</ul><a class="button subtle" href="#bai-tap/on-lai">Mở hàng đợi ôn</a>` : '<p>Khi bạn ghi một kết quả sai hoặc đánh dấu bài trọng điểm, trang sẽ hẹn ngày code lại.</p><a class="button subtle" href="#bai-tap">Mở sổ tay bài tập</a>'}</section></div>`;
+}
+
+function planV2(sub) {
+  const match = trainingData.weeks.find(week=>week.id===sub) || trainingData.weeks.find(week=>`w${week.number}`===sub) || currentWeek();
+  const completed = trainingData.weeks.filter(week=>doneCount(week)===week.tasks.length).length;
+  const archived = study.plan.flatMap(week=>week.tasks.flatMap((task,i)=>state.legacyTasks[`${week.id}-${i}`] ? [task]:[]));
+  return `${heading('Lộ trình ôn thi','44 tuần từ tháng 12/2026 đến đầu tháng 10/2027. Chốt phần lõi trước 24/1 để linh hoạt theo ngày thi trường.')}
+  <div class="summary-bar"><span>${icon('route')} ${completed}/44 tuần hoàn tất</span><span>${icon('calendar')} ${state.settings.schoolDate ? `Vòng trường ${dateLabel(state.settings.schoolDate)}` : 'Vòng trường dự kiến tháng 2/2027'}</span></div>
+  ${trainingData.phases.map((phase,index)=>`<section class="plan-group"><details class="phase panel" ${match.phase===index?'open':''}><summary><div><span class="eyebrow">${phase.window}</span><h2>${phase.title}</h2><p>${phase.hours}</p></div><span class="down">${icon('chevron')}</span></summary><p>${phase.outcome}</p><div class="accordion">${trainingData.weeks.filter(week=>week.phase===index).map(week=>`<details id="lesson-${week.id}" class="lesson" ${match.id===week.id?'open':''}><summary><span class="lesson-date">Tuần ${week.number} · ${weekRange(week)}</span><strong>${esc(week.title)}</strong><span class="lesson-count">${doneCount(week)}/${week.tasks.length}</span><span class="down">${icon('chevron')}</span></summary><div class="lesson-body"><div class="checklist">${weekTasks(week)}</div><div class="button-row">${week.number===1?'<a class="button primary" href="#bai-tap/khao-sat">Mở bộ khảo sát</a>':''}${week.topicIds.map(id=>`<a class="button subtle" href="#kien-thuc/${id}">${esc(titleForTopic(id))}</a>`).join('')}${index>0?'<a class="button subtle" href="#nhat-ky">Phòng thi ảo</a>':''}</div></div></details>`).join('')}</div></details></section>`).join('')}
+  ${archived.length?`<details class="panel"><summary>Việc đã hoàn thành từ bản cũ (${archived.length})</summary><ul>${archived.map(text=>`<li>${esc(text)}</li>`).join('')}</ul></details>`:''}`;
+}
+
+function knowledgeV2(sub) {
+  const {topics,titles,states:topicStates,roadmap} = trainingData;
+  const displayed = topicTier ? topics.filter(topic=>topic.tier===Number(topicTier)) : topics;
+  return `${heading('Radar phục hồi kiến thức','Tự đánh giá theo ba tầng. Nếu quên cách triển khai một dạng, đưa về trạng thái Cần ôn lại.')}
+  <div class="tier-overview">${titles.map((title,index)=>{
+    const group = topics.filter(topic=>topic.tier===index+1);
+    const counts = Object.keys(topicStates).map(status=>group.filter(topic=>(state.topics[topic.id]?.status || 'forgotten')===status).length);
+    return `<section class="panel tier-card"><span class="eyebrow">Tầng ${index+1}</span><h2>${title}</h2><p><strong>${counts[2]}/${group.length}</strong> chuyên đề đã nắm</p><div class="tier-bar" aria-label="Tiến độ tầng ${index+1}">${counts.map((count,i)=>`<span class="state-${i}" style="flex:${count}" title="${Object.values(topicStates)[i]} · ${count}"></span>`).join('')}</div><div class="tier-breakdown">${counts.map((count,i)=>`<span><i class="state-${i}"></i>${Object.values(topicStates)[i]} ${count}</span>`).join('')}</div></section>`;
+  }).join('')}</div>
+  <div class="chips" aria-label="Chọn tầng">${['','1','2','3'].map(tier=>`<button class="chip" type="button" data-action="tier" data-value="${tier}" aria-pressed="${tier===topicTier}">${tier?`Tầng ${tier}`:'Tất cả'}</button>`).join('')}</div>
+  <div class="knowledge-grid">${displayed.map(topic=>`<article class="panel knowledge" id="topic-${topic.id}"><div class="knowledge-top"><span class="metric-icon">${icon(topic.icon)}</span><span class="tag">Tầng ${topic.tier}</span></div><h2>${esc(topic.title)}</h2><p>${esc(topic.summary)}</p><details ${sub===topic.id?'open':''}><summary>Nội dung & cách tự kiểm tra</summary><p>${esc(topic.learn)}</p><div class="tip"><strong>Tự kiểm tra</strong><p>${esc(topic.check)}</p></div></details><div class="knowledge-actions">${external(topic.vnoi.url,topic.vnoi.label)}${topic.source!=='VNOI Wiki'?external(topic.url,topic.source):''}<a class="text-link" href="#bai-tap/${topic.id}">Luyện bài</a></div><label class="topic-progress">Trạng thái<select aria-label="Trạng thái ${esc(topic.title)}" data-topic="${topic.id}">${plainOptions(Object.entries(topicStates),state.topics[topic.id]?.status || 'forgotten')}</select></label>${state.topics[topic.id]?.last_practiced?`<small class="muted">Ôn gần nhất ${dateLabel(state.topics[topic.id].last_practiced)}</small>`:''}</article>`).join('')}</div>
+  <details class="panel roadmap"><summary>26 chặng tham khảo từ VNOI Roadmap</summary><p>Nhóm phân tích độ phức tạp vào phần thuật toán cơ bản. ${external('https://roadmap.sh/r/vnoi-roadmap','Mở roadmap gốc')}</p><ol>${roadmap.map(step=>`<li>${esc(step.title)}</li>`).join('')}</ol></details>`;
+}
+
+function workbook() {
+  const {topics,verdicts} = trainingData;
+  const sources = [...new Set(problemBank().map(item=>item.source))].sort();
+  return `${heading('Sổ tay bài tập','Mở đề gốc, nộp trên hệ thống chấm rồi ghi kết quả và điều cần nhớ.')}
+  <div class="workbook-top"><div class="chips" aria-label="Nhóm bài"><a class="chip" href="#bai-tap" aria-current="${filters.mode==='all'?'page':'false'}">Danh mục</a><a class="chip" href="#bai-tap/khao-sat" aria-current="${filters.mode==='diagnostic'?'page':'false'}">5 bài khảo sát</a><a class="chip" href="#bai-tap/on-lai" aria-current="${filters.mode==='due'?'page':'false'}">Cần ôn hôm nay</a></div><button class="button primary" data-action="new-problem">Thêm bài bằng link</button></div>
+  ${filters.mode==='diagnostic'?'<div class="summary-bar"><span>120 phút · Ghi hai phần yếu nhất sau khi làm</span><button class="button subtle small" data-action="open-diagnostic">Mở đồng hồ 120 phút</button></div>':''}
+  ${filters.mode==='due'?'<div class="summary-bar"><span>Code lại từ đầu. Lượt tiếp theo sẽ được lên lịch sau khi bạn đánh dấu đã code lại.</span></div>':''}
+  <div class="exercise-controls"><label class="search"><span class="icon">${icon('search')}</span><input type="search" id="exercise-search" value="${esc(filters.query)}" placeholder="Tìm bài hoặc chuyên đề" aria-label="Tìm bài hoặc chuyên đề"></label><select data-filter="topic" aria-label="Chuyên đề">${options(topics.map(topic=>[topic.id,topic.title]),'Mọi chuyên đề',filters.topic)}</select><select data-filter="level" aria-label="Độ khó">${options(['Cơ bản','Vận dụng','Nâng cao'].map(x=>[x,x]),'Mọi độ khó',filters.level)}</select><select data-filter="source" aria-label="Nguồn">${options(sources.map(x=>[x,x]),'Mọi nguồn',filters.source)}</select><select data-filter="status" aria-label="Kết quả">${options(Object.entries(verdicts),'Mọi kết quả',filters.status)}</select></div>
+  <p class="list-count" id="exercise-count" role="status"></p><div class="exercise-list workbook-list" id="exercise-list"></div>`;
+}
+
+function workbookRows() {
+  const q = normalize(filters.query);
+  const today = trainingState.today();
+  const due = new Map(trainingState.due(state,today));
+  const items = problemBank().filter(item=>{
+    const status = state.problems[item.id]?.status || 'todo';
+    return (filters.mode!=='diagnostic'||item.diagnostic) && (filters.mode!=='due'||due.has(item.id)) && (!filters.topic||item.topic===filters.topic) && (!filters.level||item.level===filters.level) && (!filters.source||item.source===filters.source) && (!filters.status||status===filters.status) && (!q||normalize(`${item.title} ${titleForTopic(item.topic)} ${item.source}`).includes(q));
+  });
+  byId('exercise-count').textContent = `${items.length} bài · ${Object.values(state.problems).filter(item=>item.solve_date || item.status==='AC').length} bài từng AC trên ${problemBank().length} bài`;
+  byId('exercise-list').innerHTML = items.length ? items.map(item=>{
+    const entry = state.problems[item.id];
+    const status = entry?.status || 'todo';
+    const last = entry?.next_review_date ? `<span class="review-date">Ôn ${dateLabel(entry.next_review_date)} · lượt ${entry.stage+1}/3</span>` : entry?.stage===3 ? '<span class="review-date">Đã ôn đủ 3 lượt</span>' : '';
+    return `<article class="exercise workbook-row" id="exercise-${esc(item.id)}"><div class="exercise-name"><strong>${esc(item.title)}</strong><small>${esc(item.source)}${filters.mode==='diagnostic'?'':` · ${esc(titleForTopic(item.topic)||item.level)}`}</small>${last}</div><span class="tag result-tag result-${status}">${trainingData.verdicts[status]}</span><div class="button-row">${external(item.url,'Mở đề','button subtle small')}<button type="button" class="button subtle small" data-action="log-problem" data-value="${esc(item.id)}">Ghi kết quả</button>${due.has(item.id)?`<button type="button" class="button primary small" data-action="review-done" data-value="${esc(item.id)}">Đã code lại</button>`:''}</div></article>`;
+  }).join('') : `<div class="empty"><p>${filters.mode==='due'?'Hiện chưa có bài tới hạn theo bộ lọc.':'Không tìm thấy bài theo bộ lọc này.'}</p><button class="button subtle" data-action="clear-filters">Xóa bộ lọc</button></div>`;
+}
+
+function mistakeBook() {
+  const items = state.mistakes.filter(item=>!mistakeFilter||item.verdict===mistakeFilter);
+  return `${heading('Sổ tay lỗi sai','Xem lại nguyên nhân, bài học và những bài cần code lại trước khi thi.')}
+  <div class="summary-bar"><span>${state.mistakes.length} lượt sai đã ghi</span><a class="text-link" href="#bai-tap/on-lai">Mở bài tới lịch ôn</a></div>
+  <div class="chips" aria-label="Lọc lỗi">${['',...trainingState.outcomes].map(status=>`<button class="chip" data-action="mistake-filter" data-value="${status}" aria-pressed="${status===mistakeFilter}">${status||'Tất cả'}</button>`).join('')}</div>
+  <section class="panel records">${items.length?`<div class="record-list">${items.map(item=>`<article><div><a class="text-link" href="#bai-tap/${esc(item.problem_id)}">${esc(findProblem(item.problem_id)?.title||item.problem_id)}</a><small>${dateLabel(item.date)} · ${trainingData.verdicts[item.verdict]}</small>${item.root_cause?`<p><strong>Nguyên nhân</strong> · ${esc(item.root_cause)}</p>`:''}${item.lesson_learned?`<p><strong>Bài học</strong> · ${esc(item.lesson_learned)}</p>`:''}</div><div></div><button class="icon-button" data-action="delete-mistake" data-value="${esc(item.id)}" aria-label="Xóa ghi chú lỗi">${icon('close')}</button></article>`).join('')}</div>`:'<p>Ghi WA, TLE hoặc RTE trong Sổ tay bài tập để đưa lỗi vào đây.</p>'}</section>`;
+}
+
+function examRoom() {
+  const records = [...state.mock_exams].sort((a,b)=>b.date.localeCompare(a.date));
+  const last = records.slice(0,3);
+  const average = last.length ? `${formatNumber(last.reduce((sum,exam)=>sum+exam.total_score,0)/last.length)}/20` : '—';
+  const examKinds = [['','Đề tự chọn'],['hue','Huế bảng phổ thông 2025–2026'],['core','Bộ 4 bài ôn nền'],['advanced','Bộ 4 bài nâng cao trên VNOJ']];
+  const name = examKinds.find(([id])=>id===examPreset)?.[1];
+  const sets = {
+    hue:['hue-number','hue-table','hue-fence','hue-grow'],
+    core:['csp-contest10_haiuoc','csp-segcover2','cses-1638','cses-1667'],
+    advanced:['vnoj-hsg_hue_v2_2324_board','vnoj-hsg_hue_v2_2324_coprime','vnoj-hsg_hue_v2_2324_tree','vnoj-hsg_hue_v2_2324_maze'],
+  };
+  return `${heading('Phòng thi ảo','Luyện một phiên 150 phút, ghi điểm bốn bài và xem lại cách chia thời gian.')}
+  <div class="dash-grid journal-grid"><section class="panel timer-panel"><header class="panel-header"><div><span class="eyebrow">Đếm ngược</span><h2>Đồng hồ làm đề</h2></div><span class="metric-icon">${icon('timer')}</span></header><p>Đặt riêng thời lượng nếu đề trường hoặc bài khảo sát dùng mốc khác.</p><label class="duration">Thời lượng (phút)<input type="number" id="duration" min="1" max="300" step="1" value="${state.timer.duration}" ${state.timer.mode!=='idle'?'disabled':''}></label><div class="timer-display" id="timer-display" role="timer">02:30:00</div><div class="button-row"><button class="button primary" id="timer-main" data-action="timer-main">Bắt đầu</button><button class="button subtle" data-action="timer-reset">Đặt lại</button></div><label class="task sound-toggle"><input type="checkbox" data-control="sound" ${state.settings.sound?'checked':''}><span>Âm báo tới mốc</span></label><ul class="timer-markers"><li><strong>15 phút</strong><span>Chốt hướng làm</span></li><li><strong>75 phút</strong><span>Chốt điểm hai bài vừa sức</span></li><li><strong>140 phút</strong><span>Rà lỗi biên và tệp</span></li></ul><p class="form-note" id="timer-note" role="status"></p></section>
+  <section class="panel"><header class="panel-header"><h2>Chọn bộ đề</h2><span class="metric-icon">${icon('book')}</span></header><label class="form-stack">Bộ đề tham khảo<select id="exam-set">${plainOptions(examKinds,examPreset)}</select></label>${examPreset==='hue'?'<p>Đề phổ thông 2025–2026. Bốn bài đều dùng tệp vào/ra. Mở bản đề trước khi bật giờ.</p>':examPreset==='advanced'?'<p>Bộ tự luyện lấy từ đề chọn đội tuyển HSG quốc gia Huế. Dùng sau khi đã chắc vòng trường.</p>':'<p>Luyện trong một phiên liền mạch, mở đủ đề trước giờ và tự ghi kết quả.</p>'}
+  ${sets[examPreset]?`<ol class="exam-set">${sets[examPreset].map(id=>{const problem=findProblem(id);const stem=id.slice(4).toUpperCase();const note=examPreset==='hue'?`${stem}.INP · ${stem}.OUT`:examPreset==='advanced'?id.slice(5):'';return `<li>${external(problem.url,problem.title)}${note?`<code>${esc(note)}</code>`:''}</li>`;}).join('')}</ol>`:''}<div class="button-row">${external('https://vjudge.net/','Mở VJudge','button subtle')}${external('https://oj.vnoi.info/post/653-vnoj-x-virtual-judge','Cách dùng VNOJ với VJudge','text-link')}</div>${examPreset==='advanced'?`<p>${external('https://oj.vnoi.info/contest/hue_v2_2324','Mở kỳ thi gốc trên VNOJ')}</p>`:''}<p>Phân thời gian gợi ý 15 phút đọc đề, 60 phút làm bài chắc, 65 phút cho bài khó, 10 phút rà lỗi.</p><a class="text-link" href="#kho-ma">Mở checklist trước khi nộp</a></section></div>
+  <div class="dash-grid journal-grid"><section class="panel"><header class="panel-header"><h2>Ghi điểm thi thử</h2><span class="metric-icon">${icon('chart')}</span></header><form id="exam-form" class="form-stack"><label>Tên đề<input id="exam-title" name="title" maxlength="90" value="${esc(examPreset?name:'')}" placeholder="Ví dụ · Đề trường số 1" required></label><div class="settings-fields"><label>Ngày làm<input type="date" name="date" value="${trainingState.today()}" max="${trainingState.today()}" required></label><label>Thời lượng<input type="number" name="duration" value="${state.timer.duration}" min="1" max="300" step="1" required></label></div><fieldset class="exam-scores"><legend>Điểm theo bài · Tổng tối đa 20</legend>${[1,2,3,4].map(i=>`<div><strong>${examPreset==='hue'?['NUMBER','TABLE','FENCE','GROW'][i-1]:`Bài ${i}`}</strong><label>Điểm<input type="number" name="score${i}" value="0" min="0" max="20" step="0.01" required></label><label>Tối đa<input type="number" name="max${i}" value="5" min="0" max="20" step="0.01" required></label></div>`).join('')}</fieldset><label>Điểm nhóm test (nếu có)<textarea name="subtasks" maxlength="1000" rows="2" placeholder="Bài 3 · nhóm 1 được 1,5/1,5; nhóm 2 được 0,5/2"></textarea></label><label>Chiến thuật & lỗi cần sửa<textarea name="note" maxlength="1200" rows="2" placeholder="Ví dụ · Rà tên tệp trước 10 phút cuối"></textarea></label><div class="button-row"><button class="button primary" type="submit">Lưu kết quả</button><output id="exam-total" aria-live="polite">0/20</output></div><p class="form-note" id="exam-message" role="status"></p></form></section>
+  <section class="panel score-chart"><header class="panel-header"><div><span class="eyebrow">Thang điểm 20</span><h2>Tiến bộ qua các đề</h2></div><strong class="score-pill">TB 3 đề gần nhất · ${average}</strong></header>${records.length?`<ol aria-label="Biểu đồ điểm 10 đề gần nhất">${records.slice(0,10).reverse().map(exam=>`<li><div><strong>${esc(exam.exam_name)}</strong><span>${formatNumber(exam.total_score)}/20</span></div>${progress(exam.total_score,20,`Điểm ${exam.exam_name}`)}<small>${dateLabel(exam.date)}</small></li>`).join('')}</ol>`:'<p>Điểm sẽ xuất hiện ở đây sau khi bạn lưu đề thử đầu tiên.</p>'}</section></div>
+  <section class="panel records"><header class="panel-header"><h2>Kết quả đã lưu</h2><span class="badge">${records.length} đề</span></header>${records.length?`<div class="record-list">${records.map(exam=>`<article><div><strong>${esc(exam.exam_name)}</strong><small>${dateLabel(exam.date)} · ${exam.duration_minutes} phút</small>${exam.problem_scores.length?`<p>${exam.problem_scores.map((score,i)=>`Bài ${i+1} ${formatNumber(score)}/${formatNumber(exam.problem_max[i])}`).join(' · ')}</p>`:''}${exam.subtasks?`<p>${esc(exam.subtasks)}</p>`:''}${exam.notes?`<p>${esc(exam.notes)}</p>`:''}</div><strong class="record-score">${formatNumber(exam.total_score)}<small>/20</small></strong><button class="icon-button" data-action="delete-exam" data-value="${esc(exam.id)}" aria-label="Xóa đề thi thử">${icon('close')}</button></article>`).join('')}</div>`:'<p>Chưa có kết quả thi thử.</p>'}</section>`;
+}
+
+function templatesPage() {
+  return `${heading('Kho mẫu C++ & checklist','Mỗi mẫu có thể sao chép hoặc tải riêng để chạy thử trên máy.')}
+  <section class="panel submit-check"><header class="panel-header"><div><span class="eyebrow">Trước khi nộp</span><h2>Checklist 5 bước</h2></div><strong class="score-pill" id="submission-count">${state.checklist.length}/5</strong></header><div class="checklist">${trainingData.checklist.map((item,i)=>`<label class="task"><input type="checkbox" data-checklist="${i}" ${state.checklist.includes(i)?'checked':''}><span>${item}</span></label>`).join('')}</div><button class="button subtle small" data-action="reset-checklist">Bỏ dấu cho lần nộp mới</button></section>
+  <div class="templates">${cppTemplates.map((template,i)=>`<details class="panel template" ${i===0?'open':''}><summary><h2>${template.title}</h2><span class="down">${icon('chevron')}</span></summary><p>${template.hint}</p><div class="button-row"><button class="button subtle small" data-action="copy-code" data-value="${template.id}">Sao chép</button><button class="button subtle small" data-action="download-code" data-value="${template.id}">Tải .cpp</button></div><pre tabindex="0"><code>${esc(template.code)}</code></pre></details>`).join('')}</div>`;
+}
+
+function sourcesV2() {
+  const sources = [...trainingData.sources,...study.sources];
+  const groups = [...new Set(hueArchive.map(entry=>entry.group))];
+  return `${heading('Nguồn học & kho đề Huế','Bắt đầu với CSP OJ và MarisaOJ. Dùng kho đề phổ thông Huế khi luyện sức bền và cách chia thời gian.')}
+  <section class="panel archive"><header class="panel-header"><div><span class="eyebrow">VietnamSon</span><h2>Mục lục đề Tin học Huế</h2></div><span class="badge">${hueArchive.length} đề</span></header><p>Ưu tiên HSG THPT khi thi thử. Nhóm chọn đội tuyển quốc gia dùng ở giai đoạn nâng cao, còn đề THCS có thể dùng để lấy lại phản xạ.</p><div class="chips" aria-label="Nhóm đề Huế">${['',...groups].map(group=>`<button class="chip" data-action="archive-group" data-value="${esc(group)}" aria-pressed="${archiveGroup===group}">${group||'Tất cả'}</button>`).join('')}</div><ul class="archive-list">${hueArchive.filter(entry=>!archiveGroup||entry.group===archiveGroup).sort((a,b)=>Number(b.group==='HSG THPT')-Number(a.group==='HSG THPT')).map(entry=>`<li><div><strong>${esc(entry.title)}</strong><small>${entry.group} · ${entry.year}</small></div>${external(entry.url,'Xem đề','button subtle small')}</li>`).join('')}</ul><p>${external('https://www.vietnamson.com/de-thi-tin-hoc-hue','Mục lục gốc VietnamSon')}</p></section>
+  ${['Bài tập & chấm','Lý thuyết','Đề Huế'].map(group=>`<section class="source-section"><h2>${group}</h2><div class="source-grid">${sources.filter(source=>source[1]===group).map(([title,kind,description,url,label])=>`<article class="panel resource"><span class="metric-icon">${icon(kind==='Lý thuyết'?'book':kind==='Đề Huế'?'calendar':'code')}</span><h3>${title}</h3><p>${description}</p>${external(url,label,'button subtle small')}</article>`).join('')}</div></section>`).join('')}
+  <aside class="panel guide"><h2>Mốc điểm tham khảo</h2><p>Đề phổ thông Huế 2025–2026 có 4 bài trong 150 phút. Có thể lấy 16–17/20 và 18+/20 làm mục tiêu khi luyện trên đề tương đương. Điều kiện tuyển, lịch thi và cách xếp giải năm 2027 theo thông báo của trường và Sở.</p><p class="credit">Ảnh Ngọ Môn · ${external('https://commons.wikimedia.org/wiki/File:Meridian_Gate_of_the_Imperial_City_of_Hu%E1%BA%BF_at_night,_seen_from_the_inside.jpg','Deepak-nsk, Wikimedia Commons · CC0')}</p></aside>`;
+}
+
+const storageKey = 'hsg-tin-hue-2027-v1';
+const byId = id => document.getElementById(id);
+const all = selector => [...document.querySelectorAll(selector)];
+const esc = value => String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+const titleForTopic = id => trainingData.topics.find(topic=>topic.id===id)?.title || '';
+const dateLabel = value => trainingState.validDate(value) ? value.split('-').reverse().join('/') : '';
+const formatNumber = value => new Intl.NumberFormat('vi-VN',{maximumFractionDigits:2}).format(value);
+const normalize = value => value.toLocaleLowerCase('vi').normalize('NFD').replace(/\p{Diacritic}/gu,'').replace(/đ/g,'d').trim();
+const weekRange = week => `${week.start.slice(8)}/${week.start.slice(5,7)}–${week.end.slice(8)}/${week.end.slice(5,7)}`;
+const problemBank = () => [...trainingState.exercises,...state.custom];
+const findProblem = id => problemBank().find(item=>item.id===id);
+const dayFormat = new Intl.DateTimeFormat('vi-VN',{timeZone:'Asia/Ho_Chi_Minh',weekday:'long',day:'numeric',month:'numeric',year:'numeric'});
+const pages = [['tong-quan','Tổng quan','home'],['lo-trinh','Lộ trình','route'],['kien-thuc','Kiến thức','book'],['bai-tap','Bài tập','code'],['so-loi','Sổ tay lỗi sai','layers'],['nhat-ky','Phòng thi ảo','timer'],['kho-ma','Mẫu C++','check'],['nguon','Nguồn học','link']];
+const shapes = {
+  home:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
+  route:'<circle cx="6" cy="6" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 6h8a4 4 0 0 1 0 8H8a2 2 0 0 0 0 4h8"/>',
+  book:'<path d="M12 5c-2-2-6-2-9-1v15c3-1 7-1 9 1 2-2 6-2 9-1V4c-3-1-7-1-9 1Zm0 0v15"/>',
+  code:'<path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/>',
+  chart:'<path d="M3 3v18h18M8 16v-4m5 4V8m5 8V5"/>',
+  link:'<path d="m10 13 4-4m-5 7-1 1a4 4 0 1 1-6-6l4-4a4 4 0 0 1 5 0m4 1 1-1a4 4 0 1 1 6 6l-4 4a4 4 0 0 1-5 0" transform="translate(1 0) scale(.92)"/>',
+  settings:'<circle cx="12" cy="12" r="3"/><path d="M10 3h4l1 3 3 1 3 1v4l-2 2v3l-3 3-3-1-3 1-3-2-1-3-3-1v-4l3-1 1-3 3-1z"/>',
+  calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4"/>',
+  check:'<path d="m4 12 5 5L20 6"/>',
+  target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+  victory:'<path d="M7 3h10v6a5 5 0 0 1-10 0V3Zm5 11v6m-4 1h8M7 5H3v2a4 4 0 0 0 4 4m10-6h4v2a4 4 0 0 1-4 4"/>',
+  timer:'<circle cx="12" cy="13" r="8"/><path d="M9 2h6m-3 7v5l3 2"/>',
+  layers:'<path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/>',
+  sort:'<path d="M3 6h18M3 12h13M3 18h8"/>',
+  menu:'<path d="M4 6h16M4 12h16M4 18h16"/>',close:'<path d="m5 5 14 14M19 5 5 19"/>',search:'<circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/>',
+  chevron:'<path d="m6 9 6 6 6-6"/>',
+};
+const icon = name => `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">${shapes[name]||shapes.target}</svg>`;
+const external = (url,label,style='text-link') => `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer" class="${style}">${esc(label)}</a>`;
+const heading = (title,description) => `<header class="page-heading"><h1>${title}</h1><p>${description}</p></header>`;
+const progress = (done,total,label) => `<progress value="${done}" max="${total}" aria-label="${esc(label)}"></progress>`;
+const plainOptions = (pairs,selected) => pairs.map(([value,name])=>`<option value="${esc(value)}" ${selected===value?'selected':''}>${esc(name)}</option>`).join('');
+const options = (pairs,label,selected) => plainOptions([['',label],...pairs],selected);
+const makeFilters = (mode='all',topic='') => ({mode,topic,query:'',source:'',level:'',status:''});
+const marks = [[15,'Đã qua 15 phút. Chốt hướng cho các bài.'],[75,'Đã qua 75 phút. Chốt hai bài vừa sức.'],[140,'Còn 10 phút nếu làm đề 150 phút. Rà lỗi và tên tệp.']];
+let state = trainingState.defaults();
+let available = true;
+try { const raw = localStorage.getItem(storageKey); if (raw) state = trainingState.hydrate(JSON.parse(raw)); } catch { available = false; }
+let filters = makeFilters();
+let topicTier = '';
+let mistakeFilter = '';
+let archiveGroup = '';
+let examPreset = 'hue';
+let toastTimeout;
+let audioContext;
+let currentRoute = '';
+let messageTimer = '';
+
+function save() {
+  try { localStorage.setItem(storageKey,JSON.stringify(state)); available = true; } catch { available = false; }
+  syncStorageStatus();
+}
+function syncStorageStatus() { byId('storage-state').textContent = available ? 'Tiến độ lưu trên trình duyệt này' : 'Trình duyệt chưa lưu được. Hãy xuất bản sao.'; }
+function toast(message) {
+  const node = byId('toast');
+  node.textContent = message;
+  node.hidden = false;
+  clearTimeout(toastTimeout);
+  toastTimeout = setTimeout(()=>{node.hidden=true;},3600);
+}
+function route() {
+  const [page,sub=''] = location.hash.slice(1).split('/');
+  return [pages.some(item=>item[0]===page)?page:'tong-quan',sub];
+}
+function currentWeek() {
+  const now = trainingState.today();
+  return trainingData.weeks.find(week=>week.start<=now&&week.end>=now) || (now<trainingData.weeks[0].start ? trainingData.weeks[0] : trainingData.weeks.at(-1));
+}
+function doneCount(week) { return week.tasks.filter((_,i)=>state.tasks[`${week.id}-${i}`]).length; }
+function weekTasks(week) {
+  return week.tasks.map((task,i)=>`<label class="task"><input type="checkbox" data-week-task="${week.id}-${i}" ${state.tasks[`${week.id}-${i}`]?'checked':''}><span>${esc(task)}</span></label>`).join('');
+}
+function toggleMenu(open) {
+  byId('rail').classList.toggle('menu-open',open);
+  document.querySelector('.menu-button').setAttribute('aria-expanded',String(open));
+}
+function render() {
+  const [page,sub] = route();
+  const active = pages.find(item=>item[0]===page);
+  const views = {'tong-quan':dashboardV2,'lo-trinh':planV2,'kien-thuc':knowledgeV2,'bai-tap':workbook,'so-loi':mistakeBook,'nhat-ky':examRoom,'kho-ma':templatesPage,'nguon':sourcesV2};
+  byId('nav').innerHTML = pages.map(([id,label,mark])=>`<a href="#${id}"${id===page?' aria-current="page"':''}>${icon(mark)}<span>${label}</span></a>`).join('');
+  byId('breadcrumb').textContent = page==='tong-quan'?dayFormat.format(new Date()):active[1];
+  byId('rail-date').textContent = dateLabel(state.settings.schoolDate)||'Tháng 2/2027 · Dự kiến';
+  byId('top-date').textContent = dateLabel(state.settings.schoolDate)||'Đặt ngày thi';
+  syncStorageStatus();
+  byId('main').innerHTML = views[page](sub);
+  if (page==='bai-tap') workbookRows();
+  if (page==='nhat-ky') updateTimer();
+}
+function onNavigation() {
+  const [page,sub] = route();
+  if (page==='bai-tap') filters = makeFilters(sub==='khao-sat'?'diagnostic':sub==='on-lai'?'due':'all',titleForTopic(sub)?sub:'');
+  if (page==='kien-thuc') topicTier = '';
+  const previous = currentRoute;
+  currentRoute = `${page}/${sub}`;
+  render();
+  toggleMenu(false);
+  const target = ({'lo-trinh':`lesson-${sub}`,'kien-thuc':`topic-${sub}`,'bai-tap':`exercise-${sub}`})[page];
+  if (target && sub && byId(target)) byId(target).scrollIntoView({block:'start'});
+  else window.scrollTo(0,0);
+  if (previous) byId('main').focus({preventScroll:true});
+}
+
+function download(name,content,type) {
+  const href = URL.createObjectURL(new Blob([content],{type}));
+  const link = document.createElement('a');
+  link.href = href;
+  link.download = name;
+  link.click();
+  setTimeout(()=>URL.revokeObjectURL(href),1200);
+}
+function openSettings() {
+  const form = byId('settings-form');
+  form.elements.schoolDate.value = state.settings.schoolDate;
+  form.elements.cityDate.value = state.settings.cityDate;
+  byId('settings-status').textContent = '';
+  byId('settings').showModal();
+}
+function showProblem(id='') {
+  const item = findProblem(id);
+  const entry = state.problems[id];
+  byId('problem-heading').textContent = item ? 'Ghi kết quả bài tập' : 'Thêm bài bằng link';
+  byId('problem-description').textContent = item?.title || 'Dán đường dẫn đề và ghi kết quả hiện tại nếu đã làm.';
+  byId('problem-fields').innerHTML = `<input type="hidden" name="id" value="${esc(item?.id)}">${item?'':`<label>Đường dẫn HTTPS<input type="url" name="url" maxlength="1200" placeholder="https://…" required></label><label>Tên bài<input name="title" maxlength="110" required></label><div class="settings-fields"><label>Chuyên đề<select name="topic">${options(trainingData.topics.map(topic=>[topic.id,topic.title]),'Chọn sau','')}</select></label><label>Độ khó<select name="level">${plainOptions(['Cơ bản','Vận dụng','Nâng cao'].map(x=>[x,x]),'Vận dụng')}</select></label></div>`}<label>Kết quả<select name="status">${plainOptions(Object.entries(trainingData.verdicts),entry?.status||'todo')}</select></label><label>Nguyên nhân sai<input name="root" maxlength="150" value="${esc(entry?.root_cause)}" placeholder="Ví dụ · Tràn số khi nhân"></label><label>Bài học rút ra<textarea name="lesson" maxlength="500" rows="2" placeholder="Ví dụ · Dùng 1LL trước phép nhân">${esc(entry?.lesson_learned)}</textarea></label><label class="task"><input type="checkbox" name="priority"><span>Xếp lịch ôn bài này</span></label>`;
+  byId('problem-message').textContent = entry?.next_review_date ? `Đã hẹn ôn ${dateLabel(entry.next_review_date)}.` : '';
+  byId('problem-dialog').showModal();
+}
+function submitProblem(data) {
+  let id = data.get('id');
+  if (!id) {
+    const url = trainingState.url(data.get('url'));
+    const title = data.get('title').trim();
+    if (!url || !title) { byId('problem-message').textContent='Điền tên bài và một đường dẫn HTTPS hợp lệ.'; return; }
+    const duplicate = problemBank().find(item=>item.title===title&&trainingState.url(item.url)===url);
+    if (duplicate) { showProblemAfterClose(duplicate.id); return; }
+    id = `own-${trainingState.uuid()}`;
+    state.custom.unshift({id,title,url,topic:data.get('topic'),level:data.get('level'),source:trainingState.platform(url)});
+  }
+  if (!findProblem(id) || !Object.hasOwn(trainingData.verdicts,data.get('status'))) return;
+  trainingState.logAttempt(state,id,data.get('status'),data.get('root'),data.get('lesson'),data.has('priority'));
+  byId('problem-dialog').close();
+  save();
+  const focus = document.querySelector(`[data-action="log-problem"][data-value="${id}"]`);
+  render();
+  if (focus) document.querySelector(`[data-action="log-problem"][data-value="${id}"]`)?.focus({preventScroll:true});
+  toast('Đã lưu bài tập.');
+}
+function showProblemAfterClose(id) { byId('problem-dialog').close(); showProblem(id); byId('problem-message').textContent='Bài này đã có. Bạn có thể ghi tiếp kết quả.'; }
+
+function secondsLeft() { return state.timer.mode==='running'?Math.max(0,Math.ceil((state.timer.endsAt-Date.now())/1000)):state.timer.remaining; }
+function enableAudio() {
+  if (!state.settings.sound) return;
+  try { audioContext ??= new AudioContext(); audioContext.resume().catch(()=>{}); } catch { /* Keep the visual alert available. */ }
+}
+function beep() {
+  if (!state.settings.sound || audioContext?.state!=='running') return;
+  const oscillator = audioContext.createOscillator();
+  const gain = audioContext.createGain();
+  const time = audioContext.currentTime;
+  oscillator.frequency.value = 660;
+  gain.gain.setValueAtTime(0.075,time);
+  gain.gain.exponentialRampToValueAtTime(0.001,time+0.24);
+  oscillator.connect(gain).connect(audioContext.destination);
+  oscillator.start(time);
+  oscillator.stop(time+0.25);
+}
+function updateTimer() {
+  const timer = state.timer;
+  const left = secondsLeft();
+  if (timer.mode==='running') {
+    const elapsed = timer.duration*60-left;
+    const current = marks.filter(([minutes])=>elapsed>=minutes*60 && minutes<timer.duration).length;
+    if (left===0 || current>timer.alerted) {
+      timer.alerted = left===0?4:current;
+      if (left===0) { timer.mode='done'; timer.remaining=0; timer.endsAt=0; }
+      messageTimer = left===0?'Đã hết giờ làm đề.':marks[current-1][1];
+      save(); beep(); toast(messageTimer);
+    }
+  }
+  const display = byId('timer-display');
+  if (!display) return;
+  const stamp = [Math.floor(left/3600),Math.floor(left/60)%60,left%60].map(part=>String(part).padStart(2,'0')).join(':');
+  if (display.textContent !== stamp) display.textContent = stamp;
+  const button = byId('timer-main');
+  button.textContent = ({idle:'Bắt đầu',running:'Tạm dừng',paused:'Tiếp tục',done:'Đã hết giờ'})[timer.mode];
+  button.disabled = timer.mode==='done';
+  byId('duration').disabled = !['idle','done'].includes(timer.mode);
+  for (const [i,entry] of all('.timer-markers li').entries()) entry.hidden = marks[i][0]>=timer.duration;
+  if (byId('timer-note').textContent!==messageTimer) byId('timer-note').textContent=messageTimer;
+}
+function timerMain() {
+  const timer = state.timer;
+  const input = byId('duration');
+  if (timer.mode==='idle') {
+    if (!input.value || !input.reportValidity()) { input.focus(); return; }
+    state.timer = trainingState.defaultTimer(Number(input.value));
+  }
+  if (state.timer.mode==='running') {
+    const left = secondsLeft();
+    if (!left) { updateTimer(); return; }
+    state.timer.remaining = left;
+    state.timer.mode='paused';
+  } else {
+    enableAudio();
+    state.timer.mode='running';
+    state.timer.endsAt=Date.now()+state.timer.remaining*1000;
+  }
+  save(); updateTimer();
+}
+function resetTimer(duration) {
+  const value = Number(duration);
+  state.timer = trainingState.defaultTimer(Number.isInteger(value)&&value>=1&&value<=300?value:150);
+  messageTimer='';
+  if (byId('duration')) byId('duration').value=state.timer.duration;
+  save(); updateTimer();
+}
+function scoreInputs(data,prefix) { return [1,2,3,4].map(i=>Number(data.get(`${prefix}${i}`))); }
+function scoreSum(scores) { return scores.reduce((sum,value)=>sum+Math.round(value*100),0)/100; }
+function submitExam(data) {
+  const scores = scoreInputs(data,'score');
+  const maxima = scoreInputs(data,'max');
+  const message = byId('exam-message');
+  if (scoreSum(maxima)!==20 || scores.some((value,i)=>value>maxima[i])) { message.textContent='Tổng điểm tối đa phải bằng 20. Điểm mỗi bài cần nằm trong thang của bài đó.'; return; }
+  const exam = trainingState.mockExam({id:trainingState.uuid(),exam_name:data.get('title'),date:data.get('date'),duration_minutes:Number(data.get('duration')),problem_scores:scores,problem_max:maxima,subtasks:data.get('subtasks'),notes:data.get('note')});
+  if (!exam || exam.date>trainingState.today()) { message.textContent='Kiểm tra tên đề, ngày làm và điểm từng bài.'; return; }
+  state.mock_exams.unshift(exam);
+  trainingState.markDay(state,exam.date);
+  save(); render(); toast('Đã lưu kết quả thi thử.');
+}
+async function copyCode(code) {
+  try { await navigator.clipboard.writeText(code); return true; } catch {
+    const area = document.createElement('textarea');
+    const focus = document.activeElement;
+    area.value=code;
+    area.className='copy-area';
+    document.body.append(area);
+    area.select();
+    try { return document.execCommand('copy'); }
+    catch { return false; }
+    finally { area.remove(); focus?.focus({preventScroll:true}); }
+  }
+}
+
+document.addEventListener('click',async event=>{
+  const control = event.target.closest('[data-action]');
+  if (!control) return;
+  const {action,value} = control.dataset;
+  if (action==='menu') toggleMenu(!byId('rail').classList.contains('menu-open'));
+  if (action==='settings') openSettings();
+  if (action==='close-settings') byId('settings').close();
+  if (action==='close-problem') byId('problem-dialog').close();
+  if (action==='export') { download(`hsg-tin-hue-${trainingState.today()}.json`,JSON.stringify(state,null,2),'application/json'); byId('settings-status').textContent='Đã tạo bản sao JSON.'; }
+  if (action==='import') byId('import-file').click();
+  if (action==='tier'||action==='mistake-filter'||action==='archive-group') {
+    if (action==='tier') topicTier=value;
+    if (action==='mistake-filter') mistakeFilter=value;
+    if (action==='archive-group') archiveGroup=value;
+    render();
+    all(`[data-action="${action}"]`).find(button=>button.dataset.value===value)?.focus({preventScroll:true});
+  }
+  if (action==='new-problem'||action==='log-problem') showProblem(value||'');
+  if (action==='clear-filters') { filters=makeFilters(filters.mode); render(); byId('exercise-search').focus(); }
+  if (action==='review-done' && trainingState.completeReview(state,value)) { save(); workbookRows(); byId('exercise-search').focus({preventScroll:true}); toast('Đã ghi lượt code lại.'); }
+  if (action==='open-diagnostic') {
+    if (state.timer.mode==='idle'||state.timer.mode==='done') resetTimer(120);
+    location.hash='#nhat-ky';
+  }
+  if (action==='timer-main') timerMain();
+  if (action==='timer-reset' && (state.timer.mode!=='running'||confirm('Đặt lại đồng hồ đang chạy?'))) resetTimer(byId('duration').value);
+  if (action==='delete-mistake' && confirm('Xóa ghi chú lỗi này?')) { state.mistakes=state.mistakes.filter(entry=>entry.id!==value); save(); render(); toast('Đã xóa ghi chú.'); }
+  if (action==='delete-exam' && confirm('Xóa kết quả thi thử này?')) { state.mock_exams=state.mock_exams.filter(entry=>entry.id!==value); save(); render(); toast('Đã xóa kết quả.'); }
+  if (action==='reset-checklist') { state.checklist=[]; save(); for (const input of all('[data-checklist]')) input.checked=false; byId('submission-count').textContent='0/5'; }
+  if (action==='download-code'||action==='copy-code') {
+    const selected = cppTemplates.find(template=>template.id===value);
+    if (!selected) return;
+    if (action==='download-code') download(`${selected.id}.cpp`,selected.code+'\n','text/plain');
+    else toast(await copyCode(selected.code)?'Đã sao chép mã C++.':'Hãy chọn mã và nhấn Ctrl+C.');
+  }
+});
+
+document.addEventListener('input',event=>{
+  const input = event.target;
+  if (input.id==='exercise-search') { filters.query=input.value; workbookRows(); }
+  if (input.id==='duration' && ['idle','done'].includes(state.timer.mode) && input.value && input.validity.valid) resetTimer(input.value);
+  if (input.form?.id==='exam-form' && input.name.startsWith('score')) byId('exam-total').textContent=`${formatNumber(scoreSum(scoreInputs(new FormData(input.form),'score')))}/20`;
+});
+document.addEventListener('change',async event=>{
+  const control = event.target;
+  const {filter,weekTask,topic,checklist,control:controlType} = control.dataset;
+  if (filter) { filters[filter]=control.value; workbookRows(); }
+  if (weekTask) {
+    if (control.checked) { state.tasks[weekTask]=true; trainingState.markDay(state); }
+    else delete state.tasks[weekTask];
+    save();
+    if (route()[0]==='tong-quan') { render(); document.querySelector(`[data-week-task="${weekTask}"]`)?.focus({preventScroll:true}); }
+    else {
+      const detail = control.closest('.lesson');
+      const week = trainingData.weeks.find(item=>`lesson-${item.id}`===detail.id);
+      detail.querySelector('.lesson-count').textContent=`${doneCount(week)}/${week.tasks.length}`;
+      const completed=trainingData.weeks.filter(item=>doneCount(item)===item.tasks.length).length;
+      document.querySelector('.summary-bar span').innerHTML=`${icon('route')} ${completed}/44 tuần hoàn tất`;
+    }
+  }
+  if (topic) {
+    const open = all('.knowledge details[open]').map(detail=>detail.closest('article').id);
+    state.topics[topic]={status:control.value,last_practiced:trainingState.today()};
+    trainingState.markDay(state); save(); render();
+    for (const id of open) byId(id)?.querySelector('details')?.setAttribute('open','');
+    document.querySelector(`[data-topic="${topic}"]`)?.focus({preventScroll:true});
+  }
+  if (checklist!==undefined) {
+    const index = Number(checklist);
+    state.checklist = state.checklist.filter(item=>item!==index);
+    if (control.checked) state.checklist.push(index);
+    save(); byId('submission-count').textContent=`${state.checklist.length}/5`;
+  }
+  if (controlType==='sound') { state.settings.sound=control.checked; enableAudio(); save(); }
+  if (control.id==='exam-set') {
+    const old = Object.fromEntries(new FormData(byId('exam-form')));
+    const defaults = ['Đề tự chọn','Huế bảng phổ thông 2025–2026','Bộ 4 bài ôn nền','Bộ 4 bài nâng cao trên VNOJ'];
+    examPreset=control.value;
+    render();
+    const form=byId('exam-form');
+    for (const [key,value] of Object.entries(old)) if (key!=='title'||(value&&!defaults.includes(value))) form.elements[key].value=value;
+    byId('exam-total').textContent=`${formatNumber(scoreSum(scoreInputs(new FormData(form),'score')))}/20`;
+    byId('exam-set').focus({preventScroll:true});
+  }
+  if (control.id==='import-file' && control.files.length) {
+    try {
+      if (control.files[0].size>8000000) throw new Error('Tệp vượt quá giới hạn 8 MB.');
+      const imported=trainingState.hydrate(JSON.parse(await control.files[0].text()));
+      if (confirm('Thay tiến độ đang có bằng bản sao này?')) {
+        state=imported; messageTimer=''; save(); render();
+        const options=byId('settings-form').elements;
+        options.schoolDate.value=state.settings.schoolDate;
+        options.cityDate.value=state.settings.cityDate;
+        byId('settings-status').textContent='Đã nhập tiến độ.';
+      }
+    } catch { byId('settings-status').textContent='Tệp không đọc được. Hãy chọn bản sao JSON của Đường đua Tin học.'; }
+    finally { control.value=''; }
+  }
+});
+document.addEventListener('submit',event=>{
+  const form=event.target;
+  if (!['settings-form','exam-form','problem-form'].includes(form.id)) return;
+  event.preventDefault();
+  const data=new FormData(form);
+  if (form.id==='exam-form') submitExam(data);
+  if (form.id==='problem-form') submitProblem(data);
+  if (form.id==='settings-form') {
+    const school=data.get('schoolDate');
+    const city=data.get('cityDate');
+    if (school && city && school>city) { byId('settings-status').textContent='Đặt ngày thi thành phố bằng hoặc sau ngày thi trường.'; return; }
+    state.settings.schoolDate=school;
+    state.settings.cityDate=city;
+    byId('settings').close(); save(); render(); toast('Đã lưu ngày thi.');
+  }
+});
+
+window.addEventListener('hashchange',onNavigation);
+document.querySelector('.skip').addEventListener('click',event=>{event.preventDefault();byId('main').focus();});
+for (const node of all('[data-icon]')) node.innerHTML=icon(node.dataset.icon);
+setInterval(updateTimer,250);
+onNavigation();
+
+</script>
+</body>
+</html>
